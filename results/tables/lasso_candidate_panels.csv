@@ -1,0 +1,3 @@
+"model","alpha","lambda","accuracy","balanced_accuracy","macro_F1","n_features","role"
+"LASSO_48",1,0.0398107170553497,0.980392156862745,0.968727639871206,0.975122771394168,48,"Preferred parsimonious model"
+"LASSO_113",1,0.00251188643150958,0.986928104575163,0.977787123164941,0.98172023507219,113,"Best CV performance"

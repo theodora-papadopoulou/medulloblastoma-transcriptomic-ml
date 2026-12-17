@@ -1,0 +1,9 @@
+"model","Actual","Predicted","Freq"
+"Majority","Group3","Group3",0
+"Majority","Group4","Group3",0
+"Majority","Group3","Group4",28
+"Majority","Group4","Group4",65
+"LASSO","Group3","Group3",26
+"LASSO","Group4","Group3",2
+"LASSO","Group3","Group4",2
+"LASSO","Group4","Group4",63

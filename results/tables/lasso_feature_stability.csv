@@ -1,0 +1,499 @@
+"probe_id","description","ensembl_id","hgnc_symbol","hgnc_id","selection_count","selection_frequency","selected_in_full_model"
+"ENSG00000064195_at","distal-less homeobox 3 [Source:HGNC Symbol;Acc:HGNC:2916]","ENSG00000064195","DLX3","HGNC:2916",50,1,TRUE
+"ENSG00000112183_at","RNA binding motif protein 24 [Source:HGNC Symbol;Acc:HGNC:21539]","ENSG00000112183","RBM24","HGNC:21539",50,1,TRUE
+"ENSG00000113389_at","natriuretic peptide receptor 3 [Source:HGNC Symbol;Acc:HGNC:7945]","ENSG00000113389","NPR3","HGNC:7945",50,1,TRUE
+"ENSG00000124479_at","Norrie disease (pseudoglioma) [Source:HGNC Symbol;Acc:HGNC:7678]","ENSG00000124479","NDP","HGNC:7678",50,1,TRUE
+"ENSG00000151229_at","solute carrier family 2 (facilitated glucose transporter), member 13 [Source:HGNC Symbol;Acc:HGNC:15956]","ENSG00000151229","SLC2A13","HGNC:15956",50,1,TRUE
+"ENSG00000166407_at","LIM domain only 1 (rhombotin 1) [Source:HGNC Symbol;Acc:HGNC:6641]","ENSG00000166407","LMO1","HGNC:6641",50,1,TRUE
+"ENSG00000181965_at","neurogenin 1 [Source:HGNC Symbol;Acc:HGNC:7764]","ENSG00000181965","NEUROG1","HGNC:7764",50,1,TRUE
+"ENSG00000207495_at","RNA, Ro-associated Y3 pseudogene 10 [Source:HGNC Symbol;Acc:HGNC:42494]","ENSG00000207495","RNY3P10","HGNC:42494",50,1,TRUE
+"ENSG00000179270_at","chromosome 2 open reading frame 71 [Source:HGNC Symbol;Acc:HGNC:34383]","ENSG00000179270","C2orf71","HGNC:34383",49,0.98,TRUE
+"ENSG00000184302_at","SIX homeobox 6 [Source:HGNC Symbol;Acc:HGNC:10892]","ENSG00000184302","SIX6","HGNC:10892",49,0.98,TRUE
+"ENSG00000157193_at","low density lipoprotein receptor-related protein 8, apolipoprotein e receptor [Source:HGNC Symbol;Acc:HGNC:6700]","ENSG00000157193","LRP8","HGNC:6700",48,0.96,TRUE
+"ENSG00000165588_at","orthodenticle homeobox 2 [Source:HGNC Symbol;Acc:HGNC:8522]","ENSG00000165588","OTX2","HGNC:8522",48,0.96,TRUE
+"ENSG00000110786_at","protein tyrosine phosphatase, non-receptor type 5 (striatum-enriched) [Source:HGNC Symbol;Acc:HGNC:9657]","ENSG00000110786","PTPN5","HGNC:9657",47,0.94,TRUE
+"ENSG00000147246_at","5-hydroxytryptamine (serotonin) receptor 2C, G protein-coupled [Source:HGNC Symbol;Acc:HGNC:5295]","ENSG00000147246","HTR2C","HGNC:5295",47,0.94,TRUE
+"ENSG00000179841_at","A kinase (PRKA) anchor protein 5 [Source:HGNC Symbol;Acc:HGNC:375]","ENSG00000179841","AKAP5","HGNC:375",47,0.94,TRUE
+"ENSG00000117600_at","Lipid phosphate phosphatase-related protein type 4  [Source:UniProtKB/Swiss-Prot;Acc:Q7Z2D5]","ENSG00000117600","","",46,0.92,TRUE
+"ENSG00000104332_at","secreted frizzled-related protein 1 [Source:HGNC Symbol;Acc:HGNC:10776]","ENSG00000104332","SFRP1","HGNC:10776",45,0.9,TRUE
+"ENSG00000125492_at","BarH-like homeobox 1 [Source:HGNC Symbol;Acc:HGNC:953]","ENSG00000125492","BARHL1","HGNC:953",45,0.9,TRUE
+"ENSG00000114757_at","peroxisomal biogenesis factor 5-like [Source:HGNC Symbol;Acc:HGNC:30024]","ENSG00000114757","PEX5L","HGNC:30024",44,0.88,TRUE
+"ENSG00000132975_at","G protein-coupled receptor 12 [Source:HGNC Symbol;Acc:HGNC:4466]","ENSG00000132975","GPR12","HGNC:4466",44,0.88,TRUE
+"ENSG00000169855_at","roundabout, axon guidance receptor, homolog 1 (Drosophila) [Source:HGNC Symbol;Acc:HGNC:10249]","ENSG00000169855","ROBO1","HGNC:10249",44,0.88,TRUE
+"ENSG00000186648_at","leucine rich repeat containing 16B [Source:HGNC Symbol;Acc:HGNC:20272]","ENSG00000186648","LRRC16B","HGNC:20272",44,0.88,TRUE
+"ENSG00000241859_at","Kallmann syndrome sequence pseudogene [Source:HGNC Symbol;Acc:HGNC:6214]","ENSG00000241859","KALP","HGNC:6214",44,0.88,TRUE
+"ENSG00000183117_at","CUB and Sushi multiple domains 1 [Source:HGNC Symbol;Acc:HGNC:14026]","ENSG00000183117","CSMD1","HGNC:14026",42,0.84,TRUE
+"ENSG00000125485_at","DEAD (Asp-Glu-Ala-Asp) box polypeptide 31 [Source:HGNC Symbol;Acc:HGNC:16715]","ENSG00000125485","DDX31","HGNC:16715",41,0.82,TRUE
+"ENSG00000090097_at","poly(rC) binding protein 4 [Source:HGNC Symbol;Acc:HGNC:8652]","ENSG00000090097","PCBP4","HGNC:8652",40,0.8,TRUE
+"ENSG00000095464_at","phosphodiesterase 6C, cGMP-specific, cone, alpha prime [Source:HGNC Symbol;Acc:HGNC:8787]","ENSG00000095464","PDE6C","HGNC:8787",40,0.8,TRUE
+"ENSG00000056291_at","neuropeptide FF receptor 2 [Source:HGNC Symbol;Acc:HGNC:4525]","ENSG00000056291","NPFFR2","HGNC:4525",39,0.78,TRUE
+"ENSG00000154330_at","phosphoglucomutase 5 [Source:HGNC Symbol;Acc:HGNC:8908]","ENSG00000154330","PGM5","HGNC:8908",39,0.78,TRUE
+"ENSG00000131096_at","peptide YY [Source:HGNC Symbol;Acc:HGNC:9748]","ENSG00000131096","PYY","HGNC:9748",38,0.76,TRUE
+"ENSG00000152749_at","G protein-coupled receptor 180 [Source:HGNC Symbol;Acc:HGNC:28899]","ENSG00000152749","GPR180","HGNC:28899",38,0.76,TRUE
+"ENSG00000171385_at","potassium voltage-gated channel, Shal-related subfamily, member 3 [Source:HGNC Symbol;Acc:HGNC:6239]","ENSG00000171385","KCND3","HGNC:6239",38,0.76,TRUE
+"ENSG00000185024_at","BRF1, RNA polymerase III transcription initiation factor 90 kDa subunit [Source:HGNC Symbol;Acc:HGNC:11551]","ENSG00000185024","BRF1","HGNC:11551",38,0.76,TRUE
+"ENSG00000200555_at","RNA, U6 small nuclear 525, pseudogene [Source:HGNC Symbol;Acc:HGNC:47488]","ENSG00000200555","RNU6-525P","HGNC:47488",38,0.76,TRUE
+"ENSG00000053702_at","nuclear receptor interacting protein 2 [Source:HGNC Symbol;Acc:HGNC:23078]","ENSG00000053702","NRIP2","HGNC:23078",37,0.74,TRUE
+"ENSG00000129514_at","forkhead box A1 [Source:HGNC Symbol;Acc:HGNC:5021]","ENSG00000129514","FOXA1","HGNC:5021",37,0.74,TRUE
+"ENSG00000176749_at","cyclin-dependent kinase 5, regulatory subunit 1 (p35) [Source:HGNC Symbol;Acc:HGNC:1775]","ENSG00000176749","CDK5R1","HGNC:1775",37,0.74,TRUE
+"ENSG00000182541_at","LIM domain kinase 2 [Source:HGNC Symbol;Acc:HGNC:6614]","ENSG00000182541","LIMK2","HGNC:6614",37,0.74,TRUE
+"ENSG00000185046_at","ankyrin repeat and sterile alpha motif domain containing 1B [Source:HGNC Symbol;Acc:HGNC:24600]","ENSG00000185046","ANKS1B","HGNC:24600",37,0.74,TRUE
+"ENSG00000007264_at","megakaryocyte-associated tyrosine kinase [Source:HGNC Symbol;Acc:HGNC:6906]","ENSG00000007264","MATK","HGNC:6906",36,0.72,TRUE
+"ENSG00000134539_at","killer cell lectin-like receptor subfamily D, member 1 [Source:HGNC Symbol;Acc:HGNC:6378]","ENSG00000134539","KLRD1","HGNC:6378",36,0.72,TRUE
+"ENSG00000174453_at","von Willebrand factor C domain containing protein 2-like [Source:HGNC Symbol;Acc:HGNC:37203]","ENSG00000174453","VWC2L","HGNC:37203",36,0.72,TRUE
+"ENSG00000197712_at","family with sequence similarity 114, member A1 [Source:HGNC Symbol;Acc:HGNC:25087]","ENSG00000197712","FAM114A1","HGNC:25087",36,0.72,TRUE
+"ENSG00000071991_at","cadherin 19, type 2 [Source:HGNC Symbol;Acc:HGNC:1758]","ENSG00000071991","CDH19","HGNC:1758",35,0.7,TRUE
+"ENSG00000087303_at","nidogen 2 (osteonidogen) [Source:HGNC Symbol;Acc:HGNC:13389]","ENSG00000087303","NID2","HGNC:13389",35,0.7,TRUE
+"ENSG00000117632_at","stathmin 1 [Source:HGNC Symbol;Acc:HGNC:6510]","ENSG00000117632","STMN1","HGNC:6510",35,0.7,TRUE
+"ENSG00000129991_at","troponin I type 3 (cardiac) [Source:HGNC Symbol;Acc:HGNC:11947]","ENSG00000129991","TNNI3","HGNC:11947",35,0.7,TRUE
+"ENSG00000155749_at","amyotrophic lateral sclerosis 2 (juvenile) chromosome region, candidate 12 [Source:HGNC Symbol;Acc:HGNC:14439]","ENSG00000155749","ALS2CR12","HGNC:14439",35,0.7,TRUE
+"ENSG00000188877_at","POTE ankyrin domain family, member A [Source:HGNC Symbol;Acc:HGNC:33893]","ENSG00000188877","POTEA","HGNC:33893",35,0.7,TRUE
+"ENSG00000140600_at","SH3-domain GRB2-like 3 [Source:HGNC Symbol;Acc:HGNC:10832]","ENSG00000140600","SH3GL3","HGNC:10832",34,0.68,TRUE
+"ENSG00000168679_at","solute carrier family 16, member 4 [Source:HGNC Symbol;Acc:HGNC:10925]","ENSG00000168679","SLC16A4","HGNC:10925",34,0.68,TRUE
+"ENSG00000171729_at","transmembrane protein 51 [Source:HGNC Symbol;Acc:HGNC:25488]","ENSG00000171729","TMEM51","HGNC:25488",34,0.68,TRUE
+"ENSG00000199475_at","RNA, 7SK small nuclear pseudogene 104 [Source:HGNC Symbol;Acc:HGNC:45828]","ENSG00000199475","RN7SKP104","HGNC:45828",34,0.68,TRUE
+"ENSG00000144821_at","myosin, heavy chain 15 [Source:HGNC Symbol;Acc:HGNC:31073]","ENSG00000144821","MYH15","HGNC:31073",32,0.64,TRUE
+"ENSG00000167434_at","carbonic anhydrase IV [Source:HGNC Symbol;Acc:HGNC:1375]","ENSG00000167434","CA4","HGNC:1375",32,0.64,TRUE
+"ENSG00000131831_at","retinoic acid induced 2 [Source:HGNC Symbol;Acc:HGNC:9835]","ENSG00000131831","RAI2","HGNC:9835",31,0.62,TRUE
+"ENSG00000135298_at","brain-specific angiogenesis inhibitor 3 [Source:HGNC Symbol;Acc:HGNC:945]","ENSG00000135298","BAI3","HGNC:945",31,0.62,TRUE
+"ENSG00000166900_at","syntaxin 3 [Source:HGNC Symbol;Acc:HGNC:11438]","ENSG00000166900","STX3","HGNC:11438",31,0.62,TRUE
+"ENSG00000170088_at","transmembrane protein 192 [Source:HGNC Symbol;Acc:HGNC:26775]","ENSG00000170088","TMEM192","HGNC:26775",31,0.62,TRUE
+"ENSG00000198586_at","tousled-like kinase 1 [Source:HGNC Symbol;Acc:HGNC:11841]","ENSG00000198586","TLK1","HGNC:11841",31,0.62,TRUE
+"ENSG00000252861_at","RNA, U6 small nuclear 448, pseudogene [Source:HGNC Symbol;Acc:HGNC:47411]","ENSG00000252861","RNU6-448P","HGNC:47411",31,0.62,TRUE
+"ENSG00000129347_at","KRI1 homolog (S. cerevisiae) [Source:HGNC Symbol;Acc:HGNC:25769]","ENSG00000129347","KRI1","HGNC:25769",30,0.6,TRUE
+"ENSG00000164616_at","F-box and leucine-rich repeat protein 21 (gene/pseudogene) [Source:HGNC Symbol;Acc:HGNC:13600]","ENSG00000164616","FBXL21","HGNC:13600",30,0.6,TRUE
+"ENSG00000066629_at","echinoderm microtubule associated protein like 1 [Source:HGNC Symbol;Acc:HGNC:3330]","ENSG00000066629","EML1","HGNC:3330",29,0.58,TRUE
+"ENSG00000144218_at","AF4/FMR2 family, member 3 [Source:HGNC Symbol;Acc:HGNC:6473]","ENSG00000144218","AFF3","HGNC:6473",29,0.58,TRUE
+"ENSG00000150471_at","latrophilin 3 [Source:HGNC Symbol;Acc:HGNC:20974]","ENSG00000150471","LPHN3","HGNC:20974",29,0.58,TRUE
+"ENSG00000177108_at","zinc finger, DHHC-type containing 22 [Source:HGNC Symbol;Acc:HGNC:20106]","ENSG00000177108","ZDHHC22","HGNC:20106",29,0.58,TRUE
+"ENSG00000182379_at","neurexophilin 4 [Source:HGNC Symbol;Acc:HGNC:8078]","ENSG00000182379","NXPH4","HGNC:8078",29,0.58,TRUE
+"ENSG00000228837_at","chromobox homolog 3 pseudogene 6 [Source:HGNC Symbol;Acc:HGNC:42878]","ENSG00000228837","CBX3P6","HGNC:42878",29,0.58,TRUE
+"ENSG00000261308_at","fidgetin-like 2 [Source:HGNC Symbol;Acc:HGNC:13287]","ENSG00000261308","FIGNL2","HGNC:13287",29,0.58,TRUE
+"ENSG00000036672_at","ubiquitin specific peptidase 2 [Source:HGNC Symbol;Acc:HGNC:12618]","ENSG00000036672","USP2","HGNC:12618",28,0.56,TRUE
+"ENSG00000101638_at","ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 5 [Source:HGNC Symbol;Acc:HGNC:17827]","ENSG00000101638","ST8SIA5","HGNC:17827",28,0.56,TRUE
+"ENSG00000109787_at","Kruppel-like factor 3 (basic) [Source:HGNC Symbol;Acc:HGNC:16516]","ENSG00000109787","KLF3","HGNC:16516",28,0.56,TRUE
+"ENSG00000135903_at","paired box 3 [Source:HGNC Symbol;Acc:HGNC:8617]","ENSG00000135903","PAX3","HGNC:8617",28,0.56,TRUE
+"ENSG00000141837_at","calcium channel, voltage-dependent, P/Q type, alpha 1A subunit [Source:HGNC Symbol;Acc:HGNC:1388]","ENSG00000141837","CACNA1A","HGNC:1388",28,0.56,TRUE
+"ENSG00000145248_at","solute carrier family 10, member 4 [Source:HGNC Symbol;Acc:HGNC:22980]","ENSG00000145248","SLC10A4","HGNC:22980",28,0.56,TRUE
+"ENSG00000100065_at","caspase recruitment domain family, member 10 [Source:HGNC Symbol;Acc:HGNC:16422]","ENSG00000100065","CARD10","HGNC:16422",27,0.54,TRUE
+"ENSG00000127252_at","HRAS-like suppressor [Source:HGNC Symbol;Acc:HGNC:14922]","ENSG00000127252","HRASLS","HGNC:14922",27,0.54,TRUE
+"ENSG00000172238_at","atonal homolog 1 (Drosophila) [Source:HGNC Symbol;Acc:HGNC:797]","ENSG00000172238","ATOH1","HGNC:797",27,0.54,TRUE
+"ENSG00000182968_at","SRY (sex determining region Y)-box 1 [Source:HGNC Symbol;Acc:HGNC:11189]","ENSG00000182968","SOX1","HGNC:11189",27,0.54,TRUE
+"ENSG00000102383_at","zinc finger, DHHC-type containing 15 [Source:HGNC Symbol;Acc:HGNC:20342]","ENSG00000102383","ZDHHC15","HGNC:20342",26,0.52,TRUE
+"ENSG00000120500_at","arrestin 3, retinal (X-arrestin) [Source:HGNC Symbol;Acc:HGNC:710]","ENSG00000120500","ARR3","HGNC:710",26,0.52,TRUE
+"ENSG00000132915_at","phosphodiesterase 6A, cGMP-specific, rod, alpha [Source:HGNC Symbol;Acc:HGNC:8785]","ENSG00000132915","PDE6A","HGNC:8785",26,0.52,TRUE
+"ENSG00000180219_at","family with sequence similarity 71, member C [Source:HGNC Symbol;Acc:HGNC:28594]","ENSG00000180219","FAM71C","HGNC:28594",26,0.52,TRUE
+"ENSG00000111300_at","N(alpha)-acetyltransferase 25, NatB auxiliary subunit [Source:HGNC Symbol;Acc:HGNC:25783]","ENSG00000111300","NAA25","HGNC:25783",25,0.5,TRUE
+"ENSG00000131446_at","mannosyl (alpha-1,3-)-glycoprotein beta-1,2-N-acetylglucosaminyltransferase [Source:HGNC Symbol;Acc:HGNC:7044]","ENSG00000131446","MGAT1","HGNC:7044",25,0.5,TRUE
+"ENSG00000156076_at","WNT inhibitory factor 1 [Source:HGNC Symbol;Acc:HGNC:18081]","ENSG00000156076","WIF1","HGNC:18081",25,0.5,TRUE
+"ENSG00000204574_at","ATP-binding cassette, sub-family F (GCN20), member 1 [Source:HGNC Symbol;Acc:HGNC:70]","ENSG00000204574","ABCF1","HGNC:70",25,0.5,TRUE
+"ENSG00000272565_at",NA,"ENSG00000272565","","",25,0.5,TRUE
+"ENSG00000043355_at","Zic family member 2 [Source:HGNC Symbol;Acc:HGNC:12873]","ENSG00000043355","ZIC2","HGNC:12873",23,0.46,TRUE
+"ENSG00000184321_at","olfactory receptor, family 51, subfamily J, member 1 (gene/pseudogene) [Source:HGNC Symbol;Acc:HGNC:14856]","ENSG00000184321","OR51J1","HGNC:14856",23,0.46,TRUE
+"ENSG00000202468_at","RNA, U4 small nuclear 17, pseudogene [Source:HGNC Symbol;Acc:HGNC:46953]","ENSG00000202468","RNU4-17P","HGNC:46953",23,0.46,TRUE
+"ENSG00000179603_at","glutamate receptor, metabotropic 8 [Source:HGNC Symbol;Acc:HGNC:4600]","ENSG00000179603","GRM8","HGNC:4600",23,0.46,FALSE
+"ENSG00000048028_at","ubiquitin specific peptidase 28 [Source:HGNC Symbol;Acc:HGNC:12625]","ENSG00000048028","USP28","HGNC:12625",22,0.44,TRUE
+"ENSG00000110723_at","exophilin 5 [Source:HGNC Symbol;Acc:HGNC:30578]","ENSG00000110723","EXPH5","HGNC:30578",22,0.44,TRUE
+"ENSG00000111432_at","frizzled class receptor 10 [Source:HGNC Symbol;Acc:HGNC:4039]","ENSG00000111432","FZD10","HGNC:4039",22,0.44,TRUE
+"ENSG00000131435_at","PDZ and LIM domain 4 [Source:HGNC Symbol;Acc:HGNC:16501]","ENSG00000131435","PDLIM4","HGNC:16501",21,0.42,TRUE
+"ENSG00000134198_at","tetraspanin 2 [Source:HGNC Symbol;Acc:HGNC:20659]","ENSG00000134198","TSPAN2","HGNC:20659",21,0.42,TRUE
+"ENSG00000198934_at","melanoma antigen family E, 1 [Source:HGNC Symbol;Acc:HGNC:24934]","ENSG00000198934","MAGEE1","HGNC:24934",21,0.42,TRUE
+"ENSG00000196361_at","ELAV like neuron-specific RNA binding protein 3 [Source:HGNC Symbol;Acc:HGNC:3314]","ENSG00000196361","ELAVL3","HGNC:3314",21,0.42,FALSE
+"ENSG00000071246_at","vasohibin 1 [Source:HGNC Symbol;Acc:HGNC:19964]","ENSG00000071246","VASH1","HGNC:19964",20,0.4,TRUE
+"ENSG00000175183_at","cysteine and glycine-rich protein 2 [Source:HGNC Symbol;Acc:HGNC:2470]","ENSG00000175183","CSRP2","HGNC:2470",20,0.4,TRUE
+"ENSG00000150551_at","LY6/PLAUR domain containing 1 [Source:HGNC Symbol;Acc:HGNC:28431]","ENSG00000150551","LYPD1","HGNC:28431",20,0.4,FALSE
+"ENSG00000117155_at","synovial sarcoma, X breakpoint 2 interacting protein [Source:HGNC Symbol;Acc:HGNC:16509]","ENSG00000117155","SSX2IP","HGNC:16509",19,0.38,TRUE
+"ENSG00000117533_at","vesicle-associated membrane protein 4 [Source:HGNC Symbol;Acc:HGNC:12645]","ENSG00000117533","VAMP4","HGNC:12645",19,0.38,TRUE
+"ENSG00000104626_at","exoribonuclease 1 [Source:HGNC Symbol;Acc:HGNC:23994]","ENSG00000104626","ERI1","HGNC:23994",18,0.36,TRUE
+"ENSG00000116852_at","kinesin family member 21B [Source:HGNC Symbol;Acc:HGNC:29442]","ENSG00000116852","KIF21B","HGNC:29442",18,0.36,TRUE
+"ENSG00000136535_at","T-box, brain, 1 [Source:HGNC Symbol;Acc:HGNC:11590]","ENSG00000136535","TBR1","HGNC:11590",18,0.36,TRUE
+"ENSG00000169218_at","R-spondin 1 [Source:HGNC Symbol;Acc:HGNC:21679]","ENSG00000169218","RSPO1","HGNC:21679",18,0.36,TRUE
+"ENSG00000102001_at","calcium channel, voltage-dependent, L type, alpha 1F subunit [Source:HGNC Symbol;Acc:HGNC:1393]","ENSG00000102001","CACNA1F","HGNC:1393",17,0.34,TRUE
+"ENSG00000175066_at","glycerol kinase 5 (putative) [Source:HGNC Symbol;Acc:HGNC:28635]","ENSG00000175066","GK5","HGNC:28635",16,0.32,TRUE
+"ENSG00000001036_at","fucosidase, alpha-L- 2, plasma [Source:HGNC Symbol;Acc:HGNC:4008]","ENSG00000001036","FUCA2","HGNC:4008",16,0.32,FALSE
+"ENSG00000087510_at","transcription factor AP-2 gamma (activating enhancer binding protein 2 gamma) [Source:HGNC Symbol;Acc:HGNC:11744]","ENSG00000087510","TFAP2C","HGNC:11744",16,0.32,FALSE
+"ENSG00000199609_at","RNA, 5S ribosomal pseudogene 124 [Source:HGNC Symbol;Acc:HGNC:43024]","ENSG00000199609","RNA5SP124","HGNC:43024",16,0.32,FALSE
+"ENSG00000137486_at","arrestin, beta 1 [Source:HGNC Symbol;Acc:HGNC:711]","ENSG00000137486","ARRB1","HGNC:711",14,0.28,TRUE
+"ENSG00000126010_at","gastrin-releasing peptide receptor [Source:HGNC Symbol;Acc:HGNC:4609]","ENSG00000126010","GRPR","HGNC:4609",14,0.28,FALSE
+"ENSG00000177791_at","myozenin 1 [Source:HGNC Symbol;Acc:HGNC:13752]","ENSG00000177791","MYOZ1","HGNC:13752",14,0.28,FALSE
+"ENSG00000204403_at","caspase 12 (gene/pseudogene) [Source:HGNC Symbol;Acc:HGNC:19004]","ENSG00000204403","CASP12","HGNC:19004",14,0.28,FALSE
+"ENSG00000127325_at","bestrophin 3 [Source:HGNC Symbol;Acc:HGNC:17105]","ENSG00000127325","BEST3","HGNC:17105",13,0.26,TRUE
+"ENSG00000186469_at","guanine nucleotide binding protein (G protein), gamma 2 [Source:HGNC Symbol;Acc:HGNC:4404]","ENSG00000186469","GNG2","HGNC:4404",13,0.26,TRUE
+"ENSG00000065609_at","synaptosomal-associated protein, 91kDa [Source:HGNC Symbol;Acc:HGNC:14986]","ENSG00000065609","SNAP91","HGNC:14986",13,0.26,FALSE
+"ENSG00000100580_at","transmembrane emp24 protein transport domain containing 8 [Source:HGNC Symbol;Acc:HGNC:18633]","ENSG00000100580","TMED8","HGNC:18633",13,0.26,FALSE
+"ENSG00000111305_at","germ cell associated 1 [Source:HGNC Symbol;Acc:HGNC:19716]","ENSG00000111305","GSG1","HGNC:19716",13,0.26,FALSE
+"ENSG00000145743_at","F-box and leucine-rich repeat protein 17 [Source:HGNC Symbol;Acc:HGNC:13615]","ENSG00000145743","FBXL17","HGNC:13615",13,0.26,FALSE
+"ENSG00000166265_at","cysteine/tyrosine-rich 1 [Source:HGNC Symbol;Acc:HGNC:16274]","ENSG00000166265","CYYR1","HGNC:16274",13,0.26,FALSE
+"ENSG00000180190_at","testis development related protein [Source:HGNC Symbol;Acc:HGNC:26951]","ENSG00000180190","TDRP","HGNC:26951",13,0.26,FALSE
+"ENSG00000187634_at","sterile alpha motif domain containing 11 [Source:HGNC Symbol;Acc:HGNC:28706]","ENSG00000187634","SAMD11","HGNC:28706",13,0.26,FALSE
+"ENSG00000058091_at","cyclin-dependent kinase 14 [Source:HGNC Symbol;Acc:HGNC:8883]","ENSG00000058091","CDK14","HGNC:8883",12,0.24,FALSE
+"ENSG00000111481_at","coatomer protein complex, subunit zeta 1 [Source:HGNC Symbol;Acc:HGNC:2243]","ENSG00000111481","COPZ1","HGNC:2243",12,0.24,FALSE
+"ENSG00000135447_at","protein phosphatase 1, regulatory (inhibitor) subunit 1A [Source:HGNC Symbol;Acc:HGNC:9286]","ENSG00000135447","PPP1R1A","HGNC:9286",12,0.24,FALSE
+"ENSG00000185664_at","premelanosome protein [Source:HGNC Symbol;Acc:HGNC:10880]","ENSG00000185664","PMEL","HGNC:10880",11,0.22,TRUE
+"ENSG00000104722_at","neurofilament, medium polypeptide [Source:HGNC Symbol;Acc:HGNC:7734]","ENSG00000104722","NEFM","HGNC:7734",11,0.22,FALSE
+"ENSG00000128655_at","phosphodiesterase 11A [Source:HGNC Symbol;Acc:HGNC:8773]","ENSG00000128655","PDE11A","HGNC:8773",11,0.22,FALSE
+"ENSG00000152229_at","proline-serine-threonine phosphatase interacting protein 2 [Source:HGNC Symbol;Acc:HGNC:9581]","ENSG00000152229","PSTPIP2","HGNC:9581",11,0.22,FALSE
+"ENSG00000176239_at","olfactory receptor, family 51, subfamily B, member 6 [Source:HGNC Symbol;Acc:HGNC:19600]","ENSG00000176239","OR51B6","HGNC:19600",11,0.22,FALSE
+"ENSG00000171722_at","chromosome 1 open reading frame 111 [Source:HGNC Symbol;Acc:HGNC:27648]","ENSG00000171722","C1orf111","HGNC:27648",10,0.2,TRUE
+"ENSG00000088451_at","TDP-glucose 4,6-dehydratase [Source:HGNC Symbol;Acc:HGNC:20324]","ENSG00000088451","TGDS","HGNC:20324",10,0.2,FALSE
+"ENSG00000105520_at","Lipid phosphate phosphatase-related protein type 2  [Source:UniProtKB/Swiss-Prot;Acc:Q96GM1]","ENSG00000105520","","",10,0.2,FALSE
+"ENSG00000113212_at","protocadherin beta 7 [Source:HGNC Symbol;Acc:HGNC:8692]","ENSG00000113212","PCDHB7","HGNC:8692",10,0.2,FALSE
+"ENSG00000127152_at","B-cell CLL/lymphoma 11B (zinc finger protein) [Source:HGNC Symbol;Acc:HGNC:13222]","ENSG00000127152","BCL11B","HGNC:13222",10,0.2,FALSE
+"ENSG00000136238_at","ras-related C3 botulinum toxin substrate 1 (rho family, small GTP binding protein Rac1) [Source:HGNC Symbol;Acc:HGNC:9801]","ENSG00000136238","RAC1","HGNC:9801",10,0.2,FALSE
+"ENSG00000138802_at","SEC24 family member B [Source:HGNC Symbol;Acc:HGNC:10704]","ENSG00000138802","SEC24B","HGNC:10704",10,0.2,FALSE
+"ENSG00000151632_at","aldo-keto reductase family 1, member C2 [Source:HGNC Symbol;Acc:HGNC:385]","ENSG00000151632","AKR1C2","HGNC:385",10,0.2,FALSE
+"ENSG00000169085_at","chromosome 8 open reading frame 46 [Source:HGNC Symbol;Acc:HGNC:28498]","ENSG00000169085","C8orf46","HGNC:28498",10,0.2,FALSE
+"ENSG00000207013_at","RNA, U6 small nuclear 804, pseudogene [Source:HGNC Symbol;Acc:HGNC:47767]","ENSG00000207013","RNU6-804P","HGNC:47767",10,0.2,FALSE
+"ENSG00000100336_at","apolipoprotein L, 4 [Source:HGNC Symbol;Acc:HGNC:14867]","ENSG00000100336","APOL4","HGNC:14867",9,0.18,FALSE
+"ENSG00000102349_at","Kruppel-like factor 8 [Source:HGNC Symbol;Acc:HGNC:6351]","ENSG00000102349","KLF8","HGNC:6351",9,0.18,FALSE
+"ENSG00000143756_at","F-box protein 28 [Source:HGNC Symbol;Acc:HGNC:29046]","ENSG00000143756","FBXO28","HGNC:29046",9,0.18,FALSE
+"ENSG00000145888_at","glycine receptor, alpha 1 [Source:HGNC Symbol;Acc:HGNC:4326]","ENSG00000145888","GLRA1","HGNC:4326",9,0.18,FALSE
+"ENSG00000162761_at","LIM homeobox transcription factor 1, alpha [Source:HGNC Symbol;Acc:HGNC:6653]","ENSG00000162761","LMX1A","HGNC:6653",9,0.18,FALSE
+"ENSG00000170365_at","SMAD family member 1 [Source:HGNC Symbol;Acc:HGNC:6767]","ENSG00000170365","SMAD1","HGNC:6767",9,0.18,FALSE
+"ENSG00000173320_at","storkhead box 2 [Source:HGNC Symbol;Acc:HGNC:25450]","ENSG00000173320","STOX2","HGNC:25450",9,0.18,FALSE
+"ENSG00000198765_at","synaptonemal complex protein 1 [Source:HGNC Symbol;Acc:HGNC:11487]","ENSG00000198765","SYCP1","HGNC:11487",9,0.18,FALSE
+"ENSG00000231160_at","KLF3 antisense RNA 1 [Source:HGNC Symbol;Acc:HGNC:25796]","ENSG00000231160","KLF3-AS1","HGNC:25796",9,0.18,FALSE
+"ENSG00000269994_at",NA,"ENSG00000269994","","",9,0.18,FALSE
+"ENSG00000075884_at","Rho GTPase activating protein 15 [Source:HGNC Symbol;Acc:HGNC:21030]","ENSG00000075884","ARHGAP15","HGNC:21030",8,0.16,FALSE
+"ENSG00000105699_at","lipolysis stimulated lipoprotein receptor [Source:HGNC Symbol;Acc:HGNC:29572]","ENSG00000105699","LSR","HGNC:29572",8,0.16,FALSE
+"ENSG00000129757_at","cyclin-dependent kinase inhibitor 1C (p57, Kip2) [Source:HGNC Symbol;Acc:HGNC:1786]","ENSG00000129757","CDKN1C","HGNC:1786",8,0.16,FALSE
+"ENSG00000152670_at","DEAD (Asp-Glu-Ala-Asp) box polypeptide 4 [Source:HGNC Symbol;Acc:HGNC:18700]","ENSG00000152670","DDX4","HGNC:18700",8,0.16,FALSE
+"ENSG00000165349_at","solute carrier family 7 (cationic amino acid transporter, y+ system), member 3 [Source:HGNC Symbol;Acc:HGNC:11061]","ENSG00000165349","SLC7A3","HGNC:11061",8,0.16,FALSE
+"ENSG00000167600_at","cytochrome P450, family 2, subfamily S, polypeptide 1 [Source:HGNC Symbol;Acc:HGNC:15654]","ENSG00000167600","CYP2S1","HGNC:15654",8,0.16,FALSE
+"ENSG00000005471_at","ATP-binding cassette, sub-family B (MDR/TAP), member 4 [Source:HGNC Symbol;Acc:HGNC:45]","ENSG00000005471","ABCB4","HGNC:45",7,0.14,FALSE
+"ENSG00000006704_at","GTF2I repeat domain containing 1 [Source:HGNC Symbol;Acc:HGNC:4661]","ENSG00000006704","GTF2IRD1","HGNC:4661",7,0.14,FALSE
+"ENSG00000065154_at","ornithine aminotransferase [Source:HGNC Symbol;Acc:HGNC:8091]","ENSG00000065154","OAT","HGNC:8091",7,0.14,FALSE
+"ENSG00000086717_at","protein phosphatase, EF-hand calcium binding domain 1 [Source:HGNC Symbol;Acc:HGNC:9243]","ENSG00000086717","PPEF1","HGNC:9243",7,0.14,FALSE
+"ENSG00000115263_at","glucagon [Source:HGNC Symbol;Acc:HGNC:4191]","ENSG00000115263","GCG","HGNC:4191",7,0.14,FALSE
+"ENSG00000125753_at","vasodilator-stimulated phosphoprotein [Source:HGNC Symbol;Acc:HGNC:12652]","ENSG00000125753","VASP","HGNC:12652",7,0.14,FALSE
+"ENSG00000139668_at","WD repeat and FYVE domain containing 2 [Source:HGNC Symbol;Acc:HGNC:20482]","ENSG00000139668","WDFY2","HGNC:20482",7,0.14,FALSE
+"ENSG00000147145_at","lysophosphatidic acid receptor 4 [Source:HGNC Symbol;Acc:HGNC:4478]","ENSG00000147145","LPAR4","HGNC:4478",7,0.14,FALSE
+"ENSG00000158169_at","Fanconi anemia, complementation group C [Source:HGNC Symbol;Acc:HGNC:3584]","ENSG00000158169","FANCC","HGNC:3584",7,0.14,FALSE
+"ENSG00000175164_at","ABO blood group (transferase A, alpha 1-3-N-acetylgalactosaminyltransferase; transferase B, alpha 1-3-galactosyltransferase) [Source:HGNC Symbol;Acc:HGNC:79]","ENSG00000175164","ABO","HGNC:79",7,0.14,FALSE
+"ENSG00000177981_at","ankyrin repeat and SOCS box containing 8 [Source:HGNC Symbol;Acc:HGNC:17183]","ENSG00000177981","ASB8","HGNC:17183",7,0.14,FALSE
+"ENSG00000189350_at","family with sequence similarity 179, member A [Source:HGNC Symbol;Acc:HGNC:33715]","ENSG00000189350","FAM179A","HGNC:33715",7,0.14,FALSE
+"ENSG00000213047_at","DENN/MADD domain containing 1B [Source:HGNC Symbol;Acc:HGNC:28404]","ENSG00000213047","DENND1B","HGNC:28404",7,0.14,FALSE
+"ENSG00000222509_at","Y RNA [Source:RFAM;Acc:RF00019]","ENSG00000222509","","",7,0.14,FALSE
+"ENSG00000232818_at","ribosomal protein S2 pseudogene 32 [Source:HGNC Symbol;Acc:HGNC:30518]","ENSG00000232818","RPS2P32","HGNC:30518",7,0.14,FALSE
+"ENSG00000242650_at","RNA, 7SL, cytoplasmic 292, pseudogene [Source:HGNC Symbol;Acc:HGNC:46308]","ENSG00000242650","RN7SL292P","HGNC:46308",7,0.14,FALSE
+"ENSG00000049192_at","ADAM metallopeptidase with thrombospondin type 1 motif, 6 [Source:HGNC Symbol;Acc:HGNC:222]","ENSG00000049192","ADAMTS6","HGNC:222",6,0.12,FALSE
+"ENSG00000065882_at","TBC1 (tre-2/USP6, BUB2, cdc16) domain family, member 1 [Source:HGNC Symbol;Acc:HGNC:11578]","ENSG00000065882","TBC1D1","HGNC:11578",6,0.12,FALSE
+"ENSG00000069966_at","guanine nucleotide binding protein (G protein), beta 5 [Source:HGNC Symbol;Acc:HGNC:4401]","ENSG00000069966","GNB5","HGNC:4401",6,0.12,FALSE
+"ENSG00000113272_at","tRNA-histidine guanylyltransferase 1-like (S. cerevisiae) [Source:HGNC Symbol;Acc:HGNC:26053]","ENSG00000113272","THG1L","HGNC:26053",6,0.12,FALSE
+"ENSG00000115252_at","phosphodiesterase 1A, calmodulin-dependent [Source:HGNC Symbol;Acc:HGNC:8774]","ENSG00000115252","PDE1A","HGNC:8774",6,0.12,FALSE
+"ENSG00000143036_at","solute carrier family 44, member 3 [Source:HGNC Symbol;Acc:HGNC:28689]","ENSG00000143036","SLC44A3","HGNC:28689",6,0.12,FALSE
+"ENSG00000143469_at","synaptotagmin XIV [Source:HGNC Symbol;Acc:HGNC:23143]","ENSG00000143469","SYT14","HGNC:23143",6,0.12,FALSE
+"ENSG00000156475_at","protein phosphatase 2, regulatory subunit B, beta [Source:HGNC Symbol;Acc:HGNC:9305]","ENSG00000156475","PPP2R2B","HGNC:9305",6,0.12,FALSE
+"ENSG00000162390_at","acyl-CoA thioesterase 11 [Source:HGNC Symbol;Acc:HGNC:18156]","ENSG00000162390","ACOT11","HGNC:18156",6,0.12,FALSE
+"ENSG00000169908_at","transmembrane 4 L six family member 1 [Source:HGNC Symbol;Acc:HGNC:11853]","ENSG00000169908","TM4SF1","HGNC:11853",6,0.12,FALSE
+"ENSG00000171055_at","fasciculation and elongation protein zeta 2 (zygin II) [Source:HGNC Symbol;Acc:HGNC:3660]","ENSG00000171055","FEZ2","HGNC:3660",6,0.12,FALSE
+"ENSG00000176406_at","regulating synaptic membrane exocytosis 2 [Source:HGNC Symbol;Acc:HGNC:17283]","ENSG00000176406","RIMS2","HGNC:17283",6,0.12,FALSE
+"ENSG00000181234_at","transmembrane protein 132C [Source:HGNC Symbol;Acc:HGNC:25436]","ENSG00000181234","TMEM132C","HGNC:25436",6,0.12,FALSE
+"ENSG00000182195_at","leucine zipper, down-regulated in cancer 1 [Source:HGNC Symbol;Acc:HGNC:6548]","ENSG00000182195","LDOC1","HGNC:6548",6,0.12,FALSE
+"ENSG00000187134_at","aldo-keto reductase family 1, member C1 [Source:HGNC Symbol;Acc:HGNC:384]","ENSG00000187134","AKR1C1","HGNC:384",6,0.12,FALSE
+"ENSG00000236654_at",NA,"ENSG00000236654","","",6,0.12,FALSE
+"ENSG00000277893_at","steroid-5-alpha-reductase, alpha polypeptide 2 (3-oxo-5 alpha-steroid delta 4-dehydrogenase alpha 2) [Source:HGNC Symbol;Acc:HGNC:11285]","ENSG00000277893","SRD5A2","HGNC:11285",6,0.12,FALSE
+"ENSG00000100300_at","translocator protein (18kDa) [Source:HGNC Symbol;Acc:HGNC:1158]","ENSG00000100300","TSPO","HGNC:1158",5,0.1,FALSE
+"ENSG00000100987_at","visual system homeobox 1 [Source:HGNC Symbol;Acc:HGNC:12723]","ENSG00000100987","VSX1","HGNC:12723",5,0.1,FALSE
+"ENSG00000105419_at","Meis homeobox 3 [Source:HGNC Symbol;Acc:HGNC:29537]","ENSG00000105419","MEIS3","HGNC:29537",5,0.1,FALSE
+"ENSG00000109944_at","chromosome 11 open reading frame 63 [Source:HGNC Symbol;Acc:HGNC:26288]","ENSG00000109944","C11orf63","HGNC:26288",5,0.1,FALSE
+"ENSG00000122477_at","leucine rich repeat containing 39 [Source:HGNC Symbol;Acc:HGNC:28228]","ENSG00000122477","LRRC39","HGNC:28228",5,0.1,FALSE
+"ENSG00000131473_at","ATP citrate lyase [Source:HGNC Symbol;Acc:HGNC:115]","ENSG00000131473","ACLY","HGNC:115",5,0.1,FALSE
+"ENSG00000139641_at","extended synaptotagmin-like protein 1 [Source:HGNC Symbol;Acc:HGNC:29534]","ENSG00000139641","ESYT1","HGNC:29534",5,0.1,FALSE
+"ENSG00000139737_at","SLAIN motif family, member 1 [Source:HGNC Symbol;Acc:HGNC:26387]","ENSG00000139737","SLAIN1","HGNC:26387",5,0.1,FALSE
+"ENSG00000160199_at","PBX/knotted 1 homeobox 1 [Source:HGNC Symbol;Acc:HGNC:9022]","ENSG00000160199","PKNOX1","HGNC:9022",5,0.1,FALSE
+"ENSG00000163568_at","absent in melanoma 2 [Source:HGNC Symbol;Acc:HGNC:357]","ENSG00000163568","AIM2","HGNC:357",5,0.1,FALSE
+"ENSG00000163618_at","Ca++-dependent secretion activator [Source:HGNC Symbol;Acc:HGNC:1426]","ENSG00000163618","CADPS","HGNC:1426",5,0.1,FALSE
+"ENSG00000166292_at","transmembrane protein 100 [Source:HGNC Symbol;Acc:HGNC:25607]","ENSG00000166292","TMEM100","HGNC:25607",5,0.1,FALSE
+"ENSG00000166839_at","ankyrin repeat and death domain containing 1A [Source:HGNC Symbol;Acc:HGNC:28002]","ENSG00000166839","ANKDD1A","HGNC:28002",5,0.1,FALSE
+"ENSG00000167552_at","tubulin, alpha 1a [Source:HGNC Symbol;Acc:HGNC:20766]","ENSG00000167552","TUBA1A","HGNC:20766",5,0.1,FALSE
+"ENSG00000172602_at","Rho family GTPase 1 [Source:HGNC Symbol;Acc:HGNC:18314]","ENSG00000172602","RND1","HGNC:18314",5,0.1,FALSE
+"ENSG00000173137_at","aarF domain containing kinase 5 [Source:HGNC Symbol;Acc:HGNC:21738]","ENSG00000173137","ADCK5","HGNC:21738",5,0.1,FALSE
+"ENSG00000182747_at","solute carrier family 35, member D3 [Source:HGNC Symbol;Acc:HGNC:15621]","ENSG00000182747","SLC35D3","HGNC:15621",5,0.1,FALSE
+"ENSG00000188375_at","H3 histone, family 3C [Source:HGNC Symbol;Acc:HGNC:33164]","ENSG00000188375","H3F3C","HGNC:33164",5,0.1,FALSE
+"ENSG00000204653_at","aspartate dehydrogenase domain containing [Source:HGNC Symbol;Acc:HGNC:33856]","ENSG00000204653","ASPDH","HGNC:33856",5,0.1,FALSE
+"ENSG00000242950_at","endogenous retrovirus group W, member 1 [Source:HGNC Symbol;Acc:HGNC:13525]","ENSG00000242950","ERVW-1","HGNC:13525",5,0.1,FALSE
+"ENSG00000252261_at","RNA, 5S ribosomal pseudogene 262 [Source:HGNC Symbol;Acc:HGNC:43162]","ENSG00000252261","RNA5SP262","HGNC:43162",5,0.1,FALSE
+"ENSG00000001629_at","ankyrin repeat and IBR domain containing 1 [Source:HGNC Symbol;Acc:HGNC:22215]","ENSG00000001629","ANKIB1","HGNC:22215",4,0.08,FALSE
+"ENSG00000053254_at","forkhead box N3 [Source:HGNC Symbol;Acc:HGNC:1928]","ENSG00000053254","FOXN3","HGNC:1928",4,0.08,FALSE
+"ENSG00000074211_at","protein phosphatase 2, regulatory subunit B, gamma [Source:HGNC Symbol;Acc:HGNC:9306]","ENSG00000074211","PPP2R2C","HGNC:9306",4,0.08,FALSE
+"ENSG00000089902_at","REST corepressor 1 [Source:HGNC Symbol;Acc:HGNC:17441]","ENSG00000089902","RCOR1","HGNC:17441",4,0.08,FALSE
+"ENSG00000100889_at","phosphoenolpyruvate carboxykinase 2 (mitochondrial) [Source:HGNC Symbol;Acc:HGNC:8725]","ENSG00000100889","PCK2","HGNC:8725",4,0.08,FALSE
+"ENSG00000111145_at","ELK3, ETS-domain protein (SRF accessory protein 2) [Source:HGNC Symbol;Acc:HGNC:3325]","ENSG00000111145","ELK3","HGNC:3325",4,0.08,FALSE
+"ENSG00000111186_at","wingless-type MMTV integration site family, member 5B [Source:HGNC Symbol;Acc:HGNC:16265]","ENSG00000111186","WNT5B","HGNC:16265",4,0.08,FALSE
+"ENSG00000123572_at","Nik related kinase [Source:HGNC Symbol;Acc:HGNC:25391]","ENSG00000123572","NRK","HGNC:25391",4,0.08,FALSE
+"ENSG00000126822_at","pleckstrin homology domain containing, family G (with RhoGef domain) member 3 [Source:HGNC Symbol;Acc:HGNC:20364]","ENSG00000126822","PLEKHG3","HGNC:20364",4,0.08,FALSE
+"ENSG00000128274_at","alpha 1,4-galactosyltransferase [Source:HGNC Symbol;Acc:HGNC:18149]","ENSG00000128274","A4GALT","HGNC:18149",4,0.08,FALSE
+"ENSG00000130005_at","guanidinoacetate N-methyltransferase [Source:HGNC Symbol;Acc:HGNC:4136]","ENSG00000130005","GAMT","HGNC:4136",4,0.08,FALSE
+"ENSG00000131100_at","ATPase, H+ transporting, lysosomal 31kDa, V1 subunit E1 [Source:HGNC Symbol;Acc:HGNC:857]","ENSG00000131100","ATP6V1E1","HGNC:857",4,0.08,FALSE
+"ENSG00000163235_at","transforming growth factor, alpha [Source:HGNC Symbol;Acc:HGNC:11765]","ENSG00000163235","TGFA","HGNC:11765",4,0.08,FALSE
+"ENSG00000163683_at","small integral membrane protein 14 [Source:HGNC Symbol;Acc:HGNC:27321]","ENSG00000163683","SMIM14","HGNC:27321",4,0.08,FALSE
+"ENSG00000168268_at","5'-nucleotidase domain containing 2 [Source:HGNC Symbol;Acc:HGNC:25717]","ENSG00000168268","NT5DC2","HGNC:25717",4,0.08,FALSE
+"ENSG00000174358_at","solute carrier family 6 (neutral amino acid transporter), member 19 [Source:HGNC Symbol;Acc:HGNC:27960]","ENSG00000174358","SLC6A19","HGNC:27960",4,0.08,FALSE
+"ENSG00000179133_at","chromosome 10 open reading frame 67 [Source:HGNC Symbol;Acc:HGNC:28716]","ENSG00000179133","C10orf67","HGNC:28716",4,0.08,FALSE
+"ENSG00000184428_at","topoisomerase (DNA) I, mitochondrial [Source:HGNC Symbol;Acc:HGNC:29787]","ENSG00000184428","TOP1MT","HGNC:29787",4,0.08,FALSE
+"ENSG00000184887_at","BTB (POZ) domain containing 6 [Source:HGNC Symbol;Acc:HGNC:19897]","ENSG00000184887","BTBD6","HGNC:19897",4,0.08,FALSE
+"ENSG00000188729_at","osteocrin [Source:HGNC Symbol;Acc:HGNC:29961]","ENSG00000188729","OSTN","HGNC:29961",4,0.08,FALSE
+"ENSG00000198252_at","serine/threonine/tyrosine interacting protein [Source:HGNC Symbol;Acc:HGNC:11447]","ENSG00000198252","STYX","HGNC:11447",4,0.08,FALSE
+"ENSG00000199335_at","RNA, U6 small nuclear 204, pseudogene [Source:HGNC Symbol;Acc:HGNC:47167]","ENSG00000199335","RNU6-204P","HGNC:47167",4,0.08,FALSE
+"ENSG00000207308_at","RNA, U6 small nuclear 878, pseudogene [Source:HGNC Symbol;Acc:HGNC:47841]","ENSG00000207308","RNU6-878P","HGNC:47841",4,0.08,FALSE
+"ENSG00000223197_at","RNA, U6 small nuclear 1001, pseudogene [Source:HGNC Symbol;Acc:HGNC:47964]","ENSG00000223197","RNU6-1001P","HGNC:47964",4,0.08,FALSE
+"ENSG00000243279_at","PRA1 domain family, member 2 [Source:HGNC Symbol;Acc:HGNC:28911]","ENSG00000243279","PRAF2","HGNC:28911",4,0.08,FALSE
+"ENSG00000005961_at","integrin, alpha 2b (platelet glycoprotein IIb of IIb/IIIa complex, antigen CD41) [Source:HGNC Symbol;Acc:HGNC:6138]","ENSG00000005961","ITGA2B","HGNC:6138",3,0.06,FALSE
+"ENSG00000065665_at","Sec61 alpha 2 subunit (S. cerevisiae) [Source:HGNC Symbol;Acc:HGNC:17702]","ENSG00000065665","SEC61A2","HGNC:17702",3,0.06,FALSE
+"ENSG00000106341_at","protein phosphatase 1, regulatory subunit 17 [Source:HGNC Symbol;Acc:HGNC:16973]","ENSG00000106341","PPP1R17","HGNC:16973",3,0.06,FALSE
+"ENSG00000107643_at","mitogen-activated protein kinase 8 [Source:HGNC Symbol;Acc:HGNC:6881]","ENSG00000107643","MAPK8","HGNC:6881",3,0.06,FALSE
+"ENSG00000115526_at","carbohydrate sulfotransferase 10 [Source:HGNC Symbol;Acc:HGNC:19650]","ENSG00000115526","CHST10","HGNC:19650",3,0.06,FALSE
+"ENSG00000123064_at","DEAD (Asp-Glu-Ala-Asp) box polypeptide 54 [Source:HGNC Symbol;Acc:HGNC:20084]","ENSG00000123064","DDX54","HGNC:20084",3,0.06,FALSE
+"ENSG00000125851_at","proprotein convertase subtilisin/kexin type 2 [Source:HGNC Symbol;Acc:HGNC:8744]","ENSG00000125851","PCSK2","HGNC:8744",3,0.06,FALSE
+"ENSG00000126878_at","allograft inflammatory factor 1-like [Source:HGNC Symbol;Acc:HGNC:28904]","ENSG00000126878","AIF1L","HGNC:28904",3,0.06,FALSE
+"ENSG00000136630_at","H2.0-like homeobox [Source:HGNC Symbol;Acc:HGNC:4978]","ENSG00000136630","HLX","HGNC:4978",3,0.06,FALSE
+"ENSG00000138675_at","fibroblast growth factor 5 [Source:HGNC Symbol;Acc:HGNC:3683]","ENSG00000138675","FGF5","HGNC:3683",3,0.06,FALSE
+"ENSG00000144278_at","polypeptide N-acetylgalactosaminyltransferase 13 [Source:HGNC Symbol;Acc:HGNC:23242]","ENSG00000144278","GALNT13","HGNC:23242",3,0.06,FALSE
+"ENSG00000154134_at","roundabout, axon guidance receptor, homolog 3 (Drosophila) [Source:HGNC Symbol;Acc:HGNC:13433]","ENSG00000154134","ROBO3","HGNC:13433",3,0.06,FALSE
+"ENSG00000155307_at","SAM domain, SH3 domain and nuclear localization signals 1 [Source:HGNC Symbol;Acc:HGNC:10528]","ENSG00000155307","SAMSN1","HGNC:10528",3,0.06,FALSE
+"ENSG00000155897_at","adenylate cyclase 8 (brain) [Source:HGNC Symbol;Acc:HGNC:239]","ENSG00000155897","ADCY8","HGNC:239",3,0.06,FALSE
+"ENSG00000157514_at","TSC22 domain family, member 3 [Source:HGNC Symbol;Acc:HGNC:3051]","ENSG00000157514","TSC22D3","HGNC:3051",3,0.06,FALSE
+"ENSG00000162599_at","nuclear factor I/A [Source:HGNC Symbol;Acc:HGNC:7784]","ENSG00000162599","NFIA","HGNC:7784",3,0.06,FALSE
+"ENSG00000171634_at","bromodomain PHD finger transcription factor [Source:HGNC Symbol;Acc:HGNC:3581]","ENSG00000171634","BPTF","HGNC:3581",3,0.06,FALSE
+"ENSG00000174145_at","NACHT and WD repeat domain containing 2 [Source:HGNC Symbol;Acc:HGNC:29229]","ENSG00000174145","NWD2","HGNC:29229",3,0.06,FALSE
+"ENSG00000176927_at","EF-hand calcium binding domain 5 [Source:HGNC Symbol;Acc:HGNC:24801]","ENSG00000176927","EFCAB5","HGNC:24801",3,0.06,FALSE
+"ENSG00000177455_at","CD19 molecule [Source:HGNC Symbol;Acc:HGNC:1633]","ENSG00000177455","CD19","HGNC:1633",3,0.06,FALSE
+"ENSG00000181552_at","epididymal protein 3B [Source:HGNC Symbol;Acc:HGNC:19223]","ENSG00000181552","EDDM3B","HGNC:19223",3,0.06,FALSE
+"ENSG00000182118_at","family with sequence similarity 89, member A [Source:HGNC Symbol;Acc:HGNC:25057]","ENSG00000182118","FAM89A","HGNC:25057",3,0.06,FALSE
+"ENSG00000183249_at","neurofibromin 1 pseudogene 3 [Source:HGNC Symbol;Acc:HGNC:7766]","ENSG00000183249","NF1P3","HGNC:7766",3,0.06,FALSE
+"ENSG00000184144_at","contactin 2 (axonal) [Source:HGNC Symbol;Acc:HGNC:2172]","ENSG00000184144","CNTN2","HGNC:2172",3,0.06,FALSE
+"ENSG00000185591_at","Sp1 transcription factor [Source:HGNC Symbol;Acc:HGNC:11205]","ENSG00000185591","SP1","HGNC:11205",3,0.06,FALSE
+"ENSG00000185888_at","protease, serine, 38 [Source:HGNC Symbol;Acc:HGNC:29625]","ENSG00000185888","PRSS38","HGNC:29625",3,0.06,FALSE
+"ENSG00000186474_at","kallikrein-related peptidase 12 [Source:HGNC Symbol;Acc:HGNC:6360]","ENSG00000186474","KLK12","HGNC:6360",3,0.06,FALSE
+"ENSG00000201140_at","RNA, 7SK small nuclear pseudogene 128 [Source:HGNC Symbol;Acc:HGNC:45852]","ENSG00000201140","RN7SKP128","HGNC:45852",3,0.06,FALSE
+"ENSG00000203711_at","chromosome 6 open reading frame 99 [Source:HGNC Symbol;Acc:HGNC:21179]","ENSG00000203711","C6orf99","HGNC:21179",3,0.06,FALSE
+"ENSG00000207435_at","RNA, U6 small nuclear 114, pseudogene [Source:HGNC Symbol;Acc:HGNC:47077]","ENSG00000207435","RNU6-114P","HGNC:47077",3,0.06,FALSE
+"ENSG00000222102_at","RNA, 7SK small nuclear pseudogene 232 [Source:HGNC Symbol;Acc:HGNC:45956]","ENSG00000222102","RN7SKP232","HGNC:45956",3,0.06,FALSE
+"ENSG00000222607_at","RNA, U6 small nuclear 628, pseudogene [Source:HGNC Symbol;Acc:HGNC:47591]","ENSG00000222607","RNU6-628P","HGNC:47591",3,0.06,FALSE
+"ENSG00000236285_at","nucleophosmin 1 (nucleolar phosphoprotein B23, numatrin) pseudogene 8 [Source:HGNC Symbol;Acc:HGNC:7928]","ENSG00000236285","NPM1P8","HGNC:7928",3,0.06,FALSE
+"ENSG00000236496_at","G protein pathway suppressor 2 pseudogene 1 [Source:HGNC Symbol;Acc:HGNC:49622]","ENSG00000236496","GPS2P1","HGNC:49622",3,0.06,FALSE
+"ENSG00000237350_at","cell division cycle 42 pseudogene 6 [Source:HGNC Symbol;Acc:HGNC:44430]","ENSG00000237350","CDC42P6","HGNC:44430",3,0.06,FALSE
+"ENSG00000244094_at","small proline-rich protein 2F [Source:HGNC Symbol;Acc:HGNC:11266]","ENSG00000244094","SPRR2F","HGNC:11266",3,0.06,FALSE
+"ENSG00000249936_at","ras-related C3 botulinum toxin substrate 1 pseudogene 2 [Source:HGNC Symbol;Acc:HGNC:31414]","ENSG00000249936","RAC1P2","HGNC:31414",3,0.06,FALSE
+"ENSG00000263266_at","ribosomal protein S7 pseudogene 1 [Source:HGNC Symbol;Acc:HGNC:17081]","ENSG00000263266","RPS7P1","HGNC:17081",3,0.06,FALSE
+"ENSG00000268324_at","LRRC2 antisense RNA 1 [Source:HGNC Symbol;Acc:HGNC:15571]","ENSG00000268324","LRRC2-AS1","HGNC:15571",3,0.06,FALSE
+"ENSG00000050438_at","solute carrier family 4, sodium bicarbonate cotransporter, member 8 [Source:HGNC Symbol;Acc:HGNC:11034]","ENSG00000050438","SLC4A8","HGNC:11034",2,0.04,FALSE
+"ENSG00000064692_at","synuclein, alpha interacting protein [Source:HGNC Symbol;Acc:HGNC:11139]","ENSG00000064692","SNCAIP","HGNC:11139",2,0.04,FALSE
+"ENSG00000068323_at","transcription factor binding to IGHM enhancer 3 [Source:HGNC Symbol;Acc:HGNC:11752]","ENSG00000068323","TFE3","HGNC:11752",2,0.04,FALSE
+"ENSG00000070601_at","FERM and PDZ domain containing 1 [Source:HGNC Symbol;Acc:HGNC:29159]","ENSG00000070601","FRMPD1","HGNC:29159",2,0.04,FALSE
+"ENSG00000070785_at","eukaryotic translation initiation factor 2B, subunit 3 gamma, 58kDa [Source:HGNC Symbol;Acc:HGNC:3259]","ENSG00000070785","EIF2B3","HGNC:3259",2,0.04,FALSE
+"ENSG00000100249_at","chromosome 22 open reading frame 31 [Source:HGNC Symbol;Acc:HGNC:26931]","ENSG00000100249","C22orf31","HGNC:26931",2,0.04,FALSE
+"ENSG00000103184_at","SEC14-like 5 (S. cerevisiae) [Source:HGNC Symbol;Acc:HGNC:29032]","ENSG00000103184","SEC14L5","HGNC:29032",2,0.04,FALSE
+"ENSG00000108960_at","monocyte to macrophage differentiation-associated [Source:HGNC Symbol;Acc:HGNC:7153]","ENSG00000108960","MMD","HGNC:7153",2,0.04,FALSE
+"ENSG00000108961_at","RAN guanine nucleotide release factor [Source:HGNC Symbol;Acc:HGNC:17679]","ENSG00000108961","RANGRF","HGNC:17679",2,0.04,FALSE
+"ENSG00000109265_at","KIAA1211 [Source:HGNC Symbol;Acc:HGNC:29219]","ENSG00000109265","KIAA1211","HGNC:29219",2,0.04,FALSE
+"ENSG00000109472_at","carboxypeptidase E [Source:HGNC Symbol;Acc:HGNC:2303]","ENSG00000109472","CPE","HGNC:2303",2,0.04,FALSE
+"ENSG00000109756_at","Rap guanine nucleotide exchange factor (GEF) 2 [Source:HGNC Symbol;Acc:HGNC:16854]","ENSG00000109756","RAPGEF2","HGNC:16854",2,0.04,FALSE
+"ENSG00000112039_at","Fanconi anemia, complementation group E [Source:HGNC Symbol;Acc:HGNC:3586]","ENSG00000112039","FANCE","HGNC:3586",2,0.04,FALSE
+"ENSG00000114446_at","intraflagellar transport 57 [Source:HGNC Symbol;Acc:HGNC:17367]","ENSG00000114446","IFT57","HGNC:17367",2,0.04,FALSE
+"ENSG00000114480_at","glucan (1,4-alpha-), branching enzyme 1 [Source:HGNC Symbol;Acc:HGNC:4180]","ENSG00000114480","GBE1","HGNC:4180",2,0.04,FALSE
+"ENSG00000115593_at","SET and MYND domain containing 1 [Source:HGNC Symbol;Acc:HGNC:20986]","ENSG00000115593","SMYD1","HGNC:20986",2,0.04,FALSE
+"ENSG00000116991_at","signal-induced proliferation-associated 1 like 2 [Source:HGNC Symbol;Acc:HGNC:23800]","ENSG00000116991","SIPA1L2","HGNC:23800",2,0.04,FALSE
+"ENSG00000119042_at","SATB homeobox 2 [Source:HGNC Symbol;Acc:HGNC:21637]","ENSG00000119042","SATB2","HGNC:21637",2,0.04,FALSE
+"ENSG00000119661_at","dynein, axonemal, light chain 1 [Source:HGNC Symbol;Acc:HGNC:23247]","ENSG00000119661","DNAL1","HGNC:23247",2,0.04,FALSE
+"ENSG00000125733_at","thyroid hormone receptor interactor 10 [Source:HGNC Symbol;Acc:HGNC:12304]","ENSG00000125733","TRIP10","HGNC:12304",2,0.04,FALSE
+"ENSG00000126456_at","interferon regulatory factor 3 [Source:HGNC Symbol;Acc:HGNC:6118]","ENSG00000126456","IRF3","HGNC:6118",2,0.04,FALSE
+"ENSG00000130413_at","serine/threonine kinase 33 [Source:HGNC Symbol;Acc:HGNC:14568]","ENSG00000130413","STK33","HGNC:14568",2,0.04,FALSE
+"ENSG00000131459_at","glutamine-fructose-6-phosphate transaminase 2 [Source:HGNC Symbol;Acc:HGNC:4242]","ENSG00000131459","GFPT2","HGNC:4242",2,0.04,FALSE
+"ENSG00000134594_at","RAB33A, member RAS oncogene family [Source:HGNC Symbol;Acc:HGNC:9773]","ENSG00000134594","RAB33A","HGNC:9773",2,0.04,FALSE
+"ENSG00000137261_at","KIAA0319 [Source:HGNC Symbol;Acc:HGNC:21580]","ENSG00000137261","KIAA0319","HGNC:21580",2,0.04,FALSE
+"ENSG00000138031_at","adenylate cyclase 3 [Source:HGNC Symbol;Acc:HGNC:234]","ENSG00000138031","ADCY3","HGNC:234",2,0.04,FALSE
+"ENSG00000139865_at","tetratricopeptide repeat domain 6 [Source:HGNC Symbol;Acc:HGNC:19739]","ENSG00000139865","TTC6","HGNC:19739",2,0.04,FALSE
+"ENSG00000139874_at","somatostatin receptor 1 [Source:HGNC Symbol;Acc:HGNC:11330]","ENSG00000139874","SSTR1","HGNC:11330",2,0.04,FALSE
+"ENSG00000143032_at","BarH-like homeobox 2 [Source:HGNC Symbol;Acc:HGNC:954]","ENSG00000143032","BARHL2","HGNC:954",2,0.04,FALSE
+"ENSG00000145734_at","B double prime 1, subunit of RNA polymerase III transcription initiation factor IIIB [Source:HGNC Symbol;Acc:HGNC:13652]","ENSG00000145734","BDP1","HGNC:13652",2,0.04,FALSE
+"ENSG00000146426_at","T-cell lymphoma invasion and metastasis 2 [Source:HGNC Symbol;Acc:HGNC:11806]","ENSG00000146426","TIAM2","HGNC:11806",2,0.04,FALSE
+"ENSG00000150961_at","SEC24 family member D [Source:HGNC Symbol;Acc:HGNC:10706]","ENSG00000150961","SEC24D","HGNC:10706",2,0.04,FALSE
+"ENSG00000152578_at","glutamate receptor, ionotropic, AMPA 4 [Source:HGNC Symbol;Acc:HGNC:4574]","ENSG00000152578","GRIA4","HGNC:4574",2,0.04,FALSE
+"ENSG00000155760_at","frizzled class receptor 7 [Source:HGNC Symbol;Acc:HGNC:4045]","ENSG00000155760","FZD7","HGNC:4045",2,0.04,FALSE
+"ENSG00000156510_at","hexokinase domain containing 1 [Source:HGNC Symbol;Acc:HGNC:23302]","ENSG00000156510","HKDC1","HGNC:23302",2,0.04,FALSE
+"ENSG00000157470_at","family with sequence similarity 81, member A [Source:HGNC Symbol;Acc:HGNC:28379]","ENSG00000157470","FAM81A","HGNC:28379",2,0.04,FALSE
+"ENSG00000159217_at","insulin-like growth factor 2 mRNA binding protein 1 [Source:HGNC Symbol;Acc:HGNC:28866]","ENSG00000159217","IGF2BP1","HGNC:28866",2,0.04,FALSE
+"ENSG00000162188_at","guanine nucleotide binding protein (G protein), gamma 3 [Source:HGNC Symbol;Acc:HGNC:4405]","ENSG00000162188","GNG3","HGNC:4405",2,0.04,FALSE
+"ENSG00000162383_at","solute carrier family 1 (glutamate transporter), member 7 [Source:HGNC Symbol;Acc:HGNC:10945]","ENSG00000162383","SLC1A7","HGNC:10945",2,0.04,FALSE
+"ENSG00000162722_at","tripartite motif containing 58 [Source:HGNC Symbol;Acc:HGNC:24150]","ENSG00000162722","TRIM58","HGNC:24150",2,0.04,FALSE
+"ENSG00000162946_at","disrupted in schizophrenia 1 [Source:HGNC Symbol;Acc:HGNC:2888]","ENSG00000162946","DISC1","HGNC:2888",2,0.04,FALSE
+"ENSG00000163293_at","NIPA-like domain containing 1 [Source:HGNC Symbol;Acc:HGNC:27194]","ENSG00000163293","NIPAL1","HGNC:27194",2,0.04,FALSE
+"ENSG00000164080_at","RAD54-like 2 (S. cerevisiae) [Source:HGNC Symbol;Acc:HGNC:29123]","ENSG00000164080","RAD54L2","HGNC:29123",2,0.04,FALSE
+"ENSG00000164124_at","transmembrane protein 144 [Source:HGNC Symbol;Acc:HGNC:25633]","ENSG00000164124","TMEM144","HGNC:25633",2,0.04,FALSE
+"ENSG00000165757_at","KIAA1462 [Source:HGNC Symbol;Acc:HGNC:29283]","ENSG00000165757","KIAA1462","HGNC:29283",2,0.04,FALSE
+"ENSG00000166482_at","microfibrillar-associated protein 4 [Source:HGNC Symbol;Acc:HGNC:7035]","ENSG00000166482","MFAP4","HGNC:7035",2,0.04,FALSE
+"ENSG00000167840_at","zinc finger protein 232 [Source:HGNC Symbol;Acc:HGNC:13026]","ENSG00000167840","ZNF232","HGNC:13026",2,0.04,FALSE
+"ENSG00000168079_at","scavenger receptor class A, member 5 [Source:HGNC Symbol;Acc:HGNC:28701]","ENSG00000168079","SCARA5","HGNC:28701",2,0.04,FALSE
+"ENSG00000168530_at","myosin, light chain 1, alkali; skeletal, fast [Source:HGNC Symbol;Acc:HGNC:7582]","ENSG00000168530","MYL1","HGNC:7582",2,0.04,FALSE
+"ENSG00000168646_at","axin 2 [Source:HGNC Symbol;Acc:HGNC:904]","ENSG00000168646","AXIN2","HGNC:904",2,0.04,FALSE
+"ENSG00000168792_at","abhydrolase domain containing 15 [Source:HGNC Symbol;Acc:HGNC:26971]","ENSG00000168792","ABHD15","HGNC:26971",2,0.04,FALSE
+"ENSG00000169184_at","meningioma (disrupted in balanced translocation) 1 [Source:HGNC Symbol;Acc:HGNC:7180]","ENSG00000169184","MN1","HGNC:7180",2,0.04,FALSE
+"ENSG00000169727_at","G protein pathway suppressor 1 [Source:HGNC Symbol;Acc:HGNC:4549]","ENSG00000169727","GPS1","HGNC:4549",2,0.04,FALSE
+"ENSG00000171532_at","neuronal differentiation 2 [Source:HGNC Symbol;Acc:HGNC:7763]","ENSG00000171532","NEUROD2","HGNC:7763",2,0.04,FALSE
+"ENSG00000172594_at","sphingomyelin phosphodiesterase, acid-like 3A [Source:HGNC Symbol;Acc:HGNC:17389]","ENSG00000172594","SMPDL3A","HGNC:17389",2,0.04,FALSE
+"ENSG00000175198_at","propionyl CoA carboxylase, alpha polypeptide [Source:HGNC Symbol;Acc:HGNC:8653]","ENSG00000175198","PCCA","HGNC:8653",2,0.04,FALSE
+"ENSG00000175591_at","purinergic receptor P2Y, G-protein coupled, 2 [Source:HGNC Symbol;Acc:HGNC:8541]","ENSG00000175591","P2RY2","HGNC:8541",2,0.04,FALSE
+"ENSG00000175793_at","stratifin [Source:HGNC Symbol;Acc:HGNC:10773]","ENSG00000175793","SFN","HGNC:10773",2,0.04,FALSE
+"ENSG00000176136_at","melanocortin 5 receptor [Source:HGNC Symbol;Acc:HGNC:6933]","ENSG00000176136","MC5R","HGNC:6933",2,0.04,FALSE
+"ENSG00000178734_at","LMO7 downstream neighbor [Source:HGNC Symbol;Acc:HGNC:44370]","ENSG00000178734","LMO7DN","HGNC:44370",2,0.04,FALSE
+"ENSG00000179456_at","zinc finger and BTB domain containing 18 [Source:HGNC Symbol;Acc:HGNC:13030]","ENSG00000179456","ZBTB18","HGNC:13030",2,0.04,FALSE
+"ENSG00000184698_at","olfactory receptor, family 51, subfamily M, member 1 [Source:HGNC Symbol;Acc:HGNC:14847]","ENSG00000184698","OR51M1","HGNC:14847",2,0.04,FALSE
+"ENSG00000185149_at","neuropeptide Y receptor Y2 [Source:HGNC Symbol;Acc:HGNC:7957]","ENSG00000185149","NPY2R","HGNC:7957",2,0.04,FALSE
+"ENSG00000188175_at","HEPACAM family member 2 [Source:HGNC Symbol;Acc:HGNC:27364]","ENSG00000188175","HEPACAM2","HGNC:27364",2,0.04,FALSE
+"ENSG00000188451_at","signal recognition particle 72kDa pseudogene 2 [Source:HGNC Symbol;Acc:HGNC:31096]","ENSG00000188451","SRP72P2","HGNC:31096",2,0.04,FALSE
+"ENSG00000188522_at","family with sequence similarity 83, member G [Source:HGNC Symbol;Acc:HGNC:32554]","ENSG00000188522","FAM83G","HGNC:32554",2,0.04,FALSE
+"ENSG00000188909_at","brain-specific homeobox [Source:HGNC Symbol;Acc:HGNC:20450]","ENSG00000188909","BSX","HGNC:20450",2,0.04,FALSE
+"ENSG00000196169_at","kinesin family member 19 [Source:HGNC Symbol;Acc:HGNC:26735]","ENSG00000196169","KIF19","HGNC:26735",2,0.04,FALSE
+"ENSG00000198221_at","MLLT4 antisense RNA 1 (head to head) [Source:HGNC Symbol;Acc:HGNC:21236]","ENSG00000198221","MLLT4-AS1","HGNC:21236",2,0.04,FALSE
+"ENSG00000198496_at","neighbor of BRCA1 gene 2 (non-protein coding) [Source:HGNC Symbol;Acc:HGNC:20691]","ENSG00000198496","NBR2","HGNC:20691",2,0.04,FALSE
+"ENSG00000198712_at","mitochondrially encoded cytochrome c oxidase II [Source:HGNC Symbol;Acc:HGNC:7421]","ENSG00000198712","MT-CO2","HGNC:7421",2,0.04,FALSE
+"ENSG00000198947_at","dystrophin [Source:HGNC Symbol;Acc:HGNC:2928]","ENSG00000198947","DMD","HGNC:2928",2,0.04,FALSE
+"ENSG00000199906_at","RNA, U5B small nuclear 2, pseudogene [Source:HGNC Symbol;Acc:HGNC:34182]","ENSG00000199906","RNU5B-2P","HGNC:34182",2,0.04,FALSE
+"ENSG00000204335_at","Sp5 transcription factor [Source:HGNC Symbol;Acc:HGNC:14529]","ENSG00000204335","SP5","HGNC:14529",2,0.04,FALSE
+"ENSG00000205495_at","olfactory receptor, family 52, subfamily J, member 3 [Source:HGNC Symbol;Acc:HGNC:14799]","ENSG00000205495","OR52J3","HGNC:14799",2,0.04,FALSE
+"ENSG00000212907_at","mitochondrially encoded NADH dehydrogenase 4L [Source:HGNC Symbol;Acc:HGNC:7460]","ENSG00000212907","MT-ND4L","HGNC:7460",2,0.04,FALSE
+"ENSG00000222650_at","RNA, U2 small nuclear 70, pseudogene [Source:HGNC Symbol;Acc:HGNC:48563]","ENSG00000222650","RNU2-70P","HGNC:48563",2,0.04,FALSE
+"ENSG00000256043_at","cathepsin O [Source:HGNC Symbol;Acc:HGNC:2542]","ENSG00000256043","CTSO","HGNC:2542",2,0.04,FALSE
+"ENSG00000262943_at","arachidonate 12-lipoxygenase pseudogene 2 [Source:HGNC Symbol;Acc:HGNC:432]","ENSG00000262943","ALOX12P2","HGNC:432",2,0.04,FALSE
+"ENSG00000263944_at","RNA, 7SL, cytoplasmic 435, pseudogene [Source:HGNC Symbol;Acc:HGNC:46451]","ENSG00000263944","RN7SL435P","HGNC:46451",2,0.04,FALSE
+"ENSG00000269699_at","zinc finger, imprinted 2 [Source:HGNC Symbol;Acc:HGNC:12875]","ENSG00000269699","ZIM2","HGNC:12875",2,0.04,FALSE
+"ENSG00000004660_at","calcium/calmodulin-dependent protein kinase kinase 1, alpha [Source:HGNC Symbol;Acc:HGNC:1469]","ENSG00000004660","CAMKK1","HGNC:1469",1,0.02,FALSE
+"ENSG00000005700_at","inhibitor of Bruton agammaglobulinemia tyrosine kinase [Source:HGNC Symbol;Acc:HGNC:17853]","ENSG00000005700","IBTK","HGNC:17853",1,0.02,FALSE
+"ENSG00000007062_at","prominin 1 [Source:HGNC Symbol;Acc:HGNC:9454]","ENSG00000007062","PROM1","HGNC:9454",1,0.02,FALSE
+"ENSG00000010322_at","nischarin [Source:HGNC Symbol;Acc:HGNC:18006]","ENSG00000010322","NISCH","HGNC:18006",1,0.02,FALSE
+"ENSG00000034677_at","ring finger protein 19A, RBR E3 ubiquitin protein ligase [Source:HGNC Symbol;Acc:HGNC:13432]","ENSG00000034677","RNF19A","HGNC:13432",1,0.02,FALSE
+"ENSG00000036054_at","TBC1 domain family, member 23 [Source:HGNC Symbol;Acc:HGNC:25622]","ENSG00000036054","TBC1D23","HGNC:25622",1,0.02,FALSE
+"ENSG00000063015_at","seizure related 6 homolog (mouse) [Source:HGNC Symbol;Acc:HGNC:15955]","ENSG00000063015","SEZ6","HGNC:15955",1,0.02,FALSE
+"ENSG00000066735_at","kinesin family member 26A [Source:HGNC Symbol;Acc:HGNC:20226]","ENSG00000066735","KIF26A","HGNC:20226",1,0.02,FALSE
+"ENSG00000067601_at","postmeiotic segregation increased 2 pseudogene 4 [Source:HGNC Symbol;Acc:HGNC:9129]","ENSG00000067601","PMS2P4","HGNC:9129",1,0.02,FALSE
+"ENSG00000068976_at","phosphorylase, glycogen, muscle [Source:HGNC Symbol;Acc:HGNC:9726]","ENSG00000068976","PYGM","HGNC:9726",1,0.02,FALSE
+"ENSG00000072786_at","serine/threonine kinase 10 [Source:HGNC Symbol;Acc:HGNC:11388]","ENSG00000072786","STK10","HGNC:11388",1,0.02,FALSE
+"ENSG00000073417_at","phosphodiesterase 8A [Source:HGNC Symbol;Acc:HGNC:8793]","ENSG00000073417","PDE8A","HGNC:8793",1,0.02,FALSE
+"ENSG00000080031_at","protein tyrosine phosphatase, receptor type, H [Source:HGNC Symbol;Acc:HGNC:9672]","ENSG00000080031","PTPRH","HGNC:9672",1,0.02,FALSE
+"ENSG00000080166_at","dopachrome tautomerase [Source:HGNC Symbol;Acc:HGNC:2709]","ENSG00000080166","DCT","HGNC:2709",1,0.02,FALSE
+"ENSG00000084444_at","KIAA1467 [Source:HGNC Symbol;Acc:HGNC:29288]","ENSG00000084444","KIAA1467","HGNC:29288",1,0.02,FALSE
+"ENSG00000088727_at","kinesin family member 9 [Source:HGNC Symbol;Acc:HGNC:16666]","ENSG00000088727","KIF9","HGNC:16666",1,0.02,FALSE
+"ENSG00000092200_at","retinitis pigmentosa GTPase regulator interacting protein 1 [Source:HGNC Symbol;Acc:HGNC:13436]","ENSG00000092200","RPGRIP1","HGNC:13436",1,0.02,FALSE
+"ENSG00000100316_at","ribosomal protein L3 [Source:HGNC Symbol;Acc:HGNC:10332]","ENSG00000100316","RPL3","HGNC:10332",1,0.02,FALSE
+"ENSG00000100461_at","RNA binding motif protein 23 [Source:HGNC Symbol;Acc:HGNC:20155]","ENSG00000100461","RBM23","HGNC:20155",1,0.02,FALSE
+"ENSG00000100749_at","vaccinia related kinase 1 [Source:HGNC Symbol;Acc:HGNC:12718]","ENSG00000100749","VRK1","HGNC:12718",1,0.02,FALSE
+"ENSG00000100813_at","apoptotic chromatin condensation inducer 1 [Source:HGNC Symbol;Acc:HGNC:17066]","ENSG00000100813","ACIN1","HGNC:17066",1,0.02,FALSE
+"ENSG00000101958_at","glycine receptor, alpha 2 [Source:HGNC Symbol;Acc:HGNC:4327]","ENSG00000101958","GLRA2","HGNC:4327",1,0.02,FALSE
+"ENSG00000102104_at","retinoschisin 1 [Source:HGNC Symbol;Acc:HGNC:10457]","ENSG00000102104","RS1","HGNC:10457",1,0.02,FALSE
+"ENSG00000102678_at","fibroblast growth factor 9 [Source:HGNC Symbol;Acc:HGNC:3687]","ENSG00000102678","FGF9","HGNC:3687",1,0.02,FALSE
+"ENSG00000103056_at","sphingomyelin phosphodiesterase 3, neutral membrane (neutral sphingomyelinase II) [Source:HGNC Symbol;Acc:HGNC:14240]","ENSG00000103056","SMPD3","HGNC:14240",1,0.02,FALSE
+"ENSG00000103353_at","ubiquitin family domain containing 1 [Source:HGNC Symbol;Acc:HGNC:30565]","ENSG00000103353","UBFD1","HGNC:30565",1,0.02,FALSE
+"ENSG00000105552_at","branched chain amino-acid transaminase 2, mitochondrial [Source:HGNC Symbol;Acc:HGNC:977]","ENSG00000105552","BCAT2","HGNC:977",1,0.02,FALSE
+"ENSG00000106484_at","mesoderm specific transcript [Source:HGNC Symbol;Acc:HGNC:7028]","ENSG00000106484","MEST","HGNC:7028",1,0.02,FALSE
+"ENSG00000106992_at","adenylate kinase 1 [Source:HGNC Symbol;Acc:HGNC:361]","ENSG00000106992","AK1","HGNC:361",1,0.02,FALSE
+"ENSG00000107187_at","LIM homeobox 3 [Source:HGNC Symbol;Acc:HGNC:6595]","ENSG00000107187","LHX3","HGNC:6595",1,0.02,FALSE
+"ENSG00000110711_at","aryl hydrocarbon receptor interacting protein [Source:HGNC Symbol;Acc:HGNC:358]","ENSG00000110711","AIP","HGNC:358",1,0.02,FALSE
+"ENSG00000114646_at","chondroitin sulfate proteoglycan 5 (neuroglycan C) [Source:HGNC Symbol;Acc:HGNC:2467]","ENSG00000114646","CSPG5","HGNC:2467",1,0.02,FALSE
+"ENSG00000117154_at","immunoglobin superfamily, member 21 [Source:HGNC Symbol;Acc:HGNC:28246]","ENSG00000117154","IGSF21","HGNC:28246",1,0.02,FALSE
+"ENSG00000119689_at","dihydrolipoamide S-succinyltransferase (E2 component of 2-oxo-glutarate complex) [Source:HGNC Symbol;Acc:HGNC:2911]","ENSG00000119689","DLST","HGNC:2911",1,0.02,FALSE
+"ENSG00000123360_at","phosphodiesterase 1B, calmodulin-dependent [Source:HGNC Symbol;Acc:HGNC:8775]","ENSG00000123360","PDE1B","HGNC:8775",1,0.02,FALSE
+"ENSG00000123496_at","interleukin 13 receptor, alpha 2 [Source:HGNC Symbol;Acc:HGNC:5975]","ENSG00000123496","IL13RA2","HGNC:5975",1,0.02,FALSE
+"ENSG00000123643_at","solute carrier family 36 (proton/amino acid symporter), member 1 [Source:HGNC Symbol;Acc:HGNC:18761]","ENSG00000123643","SLC36A1","HGNC:18761",1,0.02,FALSE
+"ENSG00000124688_at","MAD2L1 binding protein [Source:HGNC Symbol;Acc:HGNC:21059]","ENSG00000124688","MAD2L1BP","HGNC:21059",1,0.02,FALSE
+"ENSG00000124813_at","runt-related transcription factor 2 [Source:HGNC Symbol;Acc:HGNC:10472]","ENSG00000124813","RUNX2","HGNC:10472",1,0.02,FALSE
+"ENSG00000124900_at","tripartite motif-containing 51 [Source:HGNC Symbol;Acc:HGNC:19023]","ENSG00000124900","TRIM51","HGNC:19023",1,0.02,FALSE
+"ENSG00000127334_at","dual-specificity tyrosine-(Y)-phosphorylation regulated kinase 2 [Source:HGNC Symbol;Acc:HGNC:3093]","ENSG00000127334","DYRK2","HGNC:3093",1,0.02,FALSE
+"ENSG00000128596_at","coiled-coil domain containing 136 [Source:HGNC Symbol;Acc:HGNC:22225]","ENSG00000128596","CCDC136","HGNC:22225",1,0.02,FALSE
+"ENSG00000128607_at","kelch domain containing 10 [Source:HGNC Symbol;Acc:HGNC:22194]","ENSG00000128607","KLHDC10","HGNC:22194",1,0.02,FALSE
+"ENSG00000130751_at","neuronal PAS domain protein 1 [Source:HGNC Symbol;Acc:HGNC:7894]","ENSG00000130751","NPAS1","HGNC:7894",1,0.02,FALSE
+"ENSG00000132640_at","BTB (POZ) domain containing 3 [Source:HGNC Symbol;Acc:HGNC:15854]","ENSG00000132640","BTBD3","HGNC:15854",1,0.02,FALSE
+"ENSG00000132953_at","exportin 4 [Source:HGNC Symbol;Acc:HGNC:17796]","ENSG00000132953","XPO4","HGNC:17796",1,0.02,FALSE
+"ENSG00000133794_at","aryl hydrocarbon receptor nuclear translocator-like [Source:HGNC Symbol;Acc:HGNC:701]","ENSG00000133794","ARNTL","HGNC:701",1,0.02,FALSE
+"ENSG00000135048_at","transmembrane protein 2 [Source:HGNC Symbol;Acc:HGNC:11869]","ENSG00000135048","TMEM2","HGNC:11869",1,0.02,FALSE
+"ENSG00000135097_at","musashi RNA-binding protein 1 [Source:HGNC Symbol;Acc:HGNC:7330]","ENSG00000135097","MSI1","HGNC:7330",1,0.02,FALSE
+"ENSG00000135324_at","melanocortin 2 receptor accessory protein 2 [Source:HGNC Symbol;Acc:HGNC:21232]","ENSG00000135324","MRAP2","HGNC:21232",1,0.02,FALSE
+"ENSG00000135525_at","microtubule-associated protein 7 [Source:HGNC Symbol;Acc:HGNC:6869]","ENSG00000135525","MAP7","HGNC:6869",1,0.02,FALSE
+"ENSG00000135587_at","sphingomyelin phosphodiesterase 2, neutral membrane (neutral sphingomyelinase) [Source:HGNC Symbol;Acc:HGNC:11121]","ENSG00000135587","SMPD2","HGNC:11121",1,0.02,FALSE
+"ENSG00000136839_at","olfactory receptor, family 13, subfamily C, member 9 [Source:HGNC Symbol;Acc:HGNC:15104]","ENSG00000136839","OR13C9","HGNC:15104",1,0.02,FALSE
+"ENSG00000136933_at","Rab9 effector protein with kelch motifs [Source:HGNC Symbol;Acc:HGNC:16896]","ENSG00000136933","RABEPK","HGNC:16896",1,0.02,FALSE
+"ENSG00000137776_at","SAFB-like, transcription modulator [Source:HGNC Symbol;Acc:HGNC:20709]","ENSG00000137776","SLTM","HGNC:20709",1,0.02,FALSE
+"ENSG00000138640_at","family with sequence similarity 13, member A [Source:HGNC Symbol;Acc:HGNC:19367]","ENSG00000138640","FAM13A","HGNC:19367",1,0.02,FALSE
+"ENSG00000139800_at","Zic family member 5 [Source:HGNC Symbol;Acc:HGNC:20322]","ENSG00000139800","ZIC5","HGNC:20322",1,0.02,FALSE
+"ENSG00000140105_at","tryptophanyl-tRNA synthetase [Source:HGNC Symbol;Acc:HGNC:12729]","ENSG00000140105","WARS","HGNC:12729",1,0.02,FALSE
+"ENSG00000140807_at","naked cuticle homolog 1 (Drosophila) [Source:HGNC Symbol;Acc:HGNC:17045]","ENSG00000140807","NKD1","HGNC:17045",1,0.02,FALSE
+"ENSG00000141338_at","ATP-binding cassette, sub-family A (ABC1), member 8 [Source:HGNC Symbol;Acc:HGNC:38]","ENSG00000141338","ABCA8","HGNC:38",1,0.02,FALSE
+"ENSG00000143190_at","POU class 2 homeobox 1 [Source:HGNC Symbol;Acc:HGNC:9212]","ENSG00000143190","POU2F1","HGNC:9212",1,0.02,FALSE
+"ENSG00000143398_at","phosphatidylinositol-4-phosphate 5-kinase, type I, alpha [Source:HGNC Symbol;Acc:HGNC:8994]","ENSG00000143398","PIP5K1A","HGNC:8994",1,0.02,FALSE
+"ENSG00000143751_at","SDE2 telomere maintenance homolog (S. pombe) [Source:HGNC Symbol;Acc:HGNC:26643]","ENSG00000143751","SDE2","HGNC:26643",1,0.02,FALSE
+"ENSG00000146411_at","solute carrier family 2 (facilitated glucose transporter), member 12 [Source:HGNC Symbol;Acc:HGNC:18067]","ENSG00000146411","SLC2A12","HGNC:18067",1,0.02,FALSE
+"ENSG00000147647_at","dihydropyrimidinase [Source:HGNC Symbol;Acc:HGNC:3013]","ENSG00000147647","DPYS","HGNC:3013",1,0.02,FALSE
+"ENSG00000149289_at","zinc finger CCCH-type containing 12C [Source:HGNC Symbol;Acc:HGNC:29362]","ENSG00000149289","ZC3H12C","HGNC:29362",1,0.02,FALSE
+"ENSG00000151640_at","dihydropyrimidinase-like 4 [Source:HGNC Symbol;Acc:HGNC:3016]","ENSG00000151640","DPYSL4","HGNC:3016",1,0.02,FALSE
+"ENSG00000153266_at","FEZ family zinc finger 2 [Source:HGNC Symbol;Acc:HGNC:13506]","ENSG00000153266","FEZF2","HGNC:13506",1,0.02,FALSE
+"ENSG00000153406_at","NmrA-like family domain containing 1 [Source:HGNC Symbol;Acc:HGNC:24987]","ENSG00000153406","NMRAL1","HGNC:24987",1,0.02,FALSE
+"ENSG00000154608_at","centrosomal protein 170kDa pseudogene 1 [Source:HGNC Symbol;Acc:HGNC:28364]","ENSG00000154608","CEP170P1","HGNC:28364",1,0.02,FALSE
+"ENSG00000154928_at","EPH receptor B1 [Source:HGNC Symbol;Acc:HGNC:3392]","ENSG00000154928","EPHB1","HGNC:3392",1,0.02,FALSE
+"ENSG00000156171_at","DNA-damage regulated autophagy modulator 2 [Source:HGNC Symbol;Acc:HGNC:28769]","ENSG00000156171","DRAM2","HGNC:28769",1,0.02,FALSE
+"ENSG00000156395_at","sortilin-related VPS10 domain containing receptor 3 [Source:HGNC Symbol;Acc:HGNC:16699]","ENSG00000156395","SORCS3","HGNC:16699",1,0.02,FALSE
+"ENSG00000157540_at","dual-specificity tyrosine-(Y)-phosphorylation regulated kinase 1A [Source:HGNC Symbol;Acc:HGNC:3091]","ENSG00000157540","DYRK1A","HGNC:3091",1,0.02,FALSE
+"ENSG00000163710_at","procollagen C-endopeptidase enhancer 2 [Source:HGNC Symbol;Acc:HGNC:8739]","ENSG00000163710","PCOLCE2","HGNC:8739",1,0.02,FALSE
+"ENSG00000163755_at","Hermansky-Pudlak syndrome 3 [Source:HGNC Symbol;Acc:HGNC:15597]","ENSG00000163755","HPS3","HGNC:15597",1,0.02,FALSE
+"ENSG00000164161_at","hedgehog interacting protein [Source:HGNC Symbol;Acc:HGNC:14866]","ENSG00000164161","HHIP","HGNC:14866",1,0.02,FALSE
+"ENSG00000164574_at","polypeptide N-acetylgalactosaminyltransferase 10 [Source:HGNC Symbol;Acc:HGNC:19873]","ENSG00000164574","GALNT10","HGNC:19873",1,0.02,FALSE
+"ENSG00000166206_at","gamma-aminobutyric acid (GABA) A receptor, beta 3 [Source:HGNC Symbol;Acc:HGNC:4083]","ENSG00000166206","GABRB3","HGNC:4083",1,0.02,FALSE
+"ENSG00000168016_at","tetratricopeptide repeat and ankyrin repeat containing 1 [Source:HGNC Symbol;Acc:HGNC:29011]","ENSG00000168016","TRANK1","HGNC:29011",1,0.02,FALSE
+"ENSG00000168875_at","SRY (sex determining region Y)-box 14 [Source:HGNC Symbol;Acc:HGNC:11193]","ENSG00000168875","SOX14","HGNC:11193",1,0.02,FALSE
+"ENSG00000168958_at","mitochondrial fission factor [Source:HGNC Symbol;Acc:HGNC:24858]","ENSG00000168958","MFF","HGNC:24858",1,0.02,FALSE
+"ENSG00000170396_at","zinc finger protein 804A [Source:HGNC Symbol;Acc:HGNC:21711]","ENSG00000170396","ZNF804A","HGNC:21711",1,0.02,FALSE
+"ENSG00000170454_at","keratin 75 [Source:HGNC Symbol;Acc:HGNC:24431]","ENSG00000170454","KRT75","HGNC:24431",1,0.02,FALSE
+"ENSG00000170500_at","LON peptidase N-terminal domain and ring finger 2 [Source:HGNC Symbol;Acc:HGNC:24788]","ENSG00000170500","LONRF2","HGNC:24788",1,0.02,FALSE
+"ENSG00000170549_at","iroquois homeobox 1 [Source:HGNC Symbol;Acc:HGNC:14358]","ENSG00000170549","IRX1","HGNC:14358",1,0.02,FALSE
+"ENSG00000170915_at","progestin and adipoQ receptor family member VIII [Source:HGNC Symbol;Acc:HGNC:15708]","ENSG00000170915","PAQR8","HGNC:15708",1,0.02,FALSE
+"ENSG00000170927_at","polycystic kidney and hepatic disease 1 (autosomal recessive) [Source:HGNC Symbol;Acc:HGNC:9016]","ENSG00000170927","PKHD1","HGNC:9016",1,0.02,FALSE
+"ENSG00000173714_at","WAP, follistatin/kazal, immunoglobulin, kunitz and netrin domain containing 2 [Source:HGNC Symbol;Acc:HGNC:30916]","ENSG00000173714","WFIKKN2","HGNC:30916",1,0.02,FALSE
+"ENSG00000174740_at","poly(A) binding protein, cytoplasmic 5 [Source:HGNC Symbol;Acc:HGNC:13629]","ENSG00000174740","PABPC5","HGNC:13629",1,0.02,FALSE
+"ENSG00000180318_at","ALX homeobox 1 [Source:HGNC Symbol;Acc:HGNC:1494]","ENSG00000180318","ALX1","HGNC:1494",1,0.02,FALSE
+"ENSG00000181350_at","leucine rich repeat containing 75A [Source:HGNC Symbol;Acc:HGNC:32403]","ENSG00000181350","LRRC75A","HGNC:32403",1,0.02,FALSE
+"ENSG00000182223_at","zygote arrest 1 [Source:HGNC Symbol;Acc:HGNC:20436]","ENSG00000182223","ZAR1","HGNC:20436",1,0.02,FALSE
+"ENSG00000184156_at","potassium voltage-gated channel, KQT-like subfamily, member 3 [Source:HGNC Symbol;Acc:HGNC:6297]","ENSG00000184156","KCNQ3","HGNC:6297",1,0.02,FALSE
+"ENSG00000184185_at","potassium inwardly-rectifying channel, subfamily J, member 12 [Source:HGNC Symbol;Acc:HGNC:6258]","ENSG00000184185","KCNJ12","HGNC:6258",1,0.02,FALSE
+"ENSG00000184697_at","claudin 6 [Source:HGNC Symbol;Acc:HGNC:2048]","ENSG00000184697","CLDN6","HGNC:2048",1,0.02,FALSE
+"ENSG00000186230_at","zinc finger protein 749 [Source:HGNC Symbol;Acc:HGNC:32783]","ENSG00000186230","ZNF749","HGNC:32783",1,0.02,FALSE
+"ENSG00000186265_at","B and T lymphocyte associated [Source:HGNC Symbol;Acc:HGNC:21087]","ENSG00000186265","BTLA","HGNC:21087",1,0.02,FALSE
+"ENSG00000186297_at","gamma-aminobutyric acid (GABA) A receptor, alpha 5 [Source:HGNC Symbol;Acc:HGNC:4079]","ENSG00000186297","GABRA5","HGNC:4079",1,0.02,FALSE
+"ENSG00000186603_at","4-hydroxyphenylpyruvate dioxygenase-like [Source:HGNC Symbol;Acc:HGNC:28242]","ENSG00000186603","HPDL","HGNC:28242",1,0.02,FALSE
+"ENSG00000186675_at","melanoma antigen family E, 2 [Source:HGNC Symbol;Acc:HGNC:24935]","ENSG00000186675","MAGEE2","HGNC:24935",1,0.02,FALSE
+"ENSG00000187079_at","TEA domain family member 1 (SV40 transcriptional enhancer factor) [Source:HGNC Symbol;Acc:HGNC:11714]","ENSG00000187079","TEAD1","HGNC:11714",1,0.02,FALSE
+"ENSG00000187118_at","C-x(9)-C motif containing 1 [Source:HGNC Symbol;Acc:HGNC:28783]","ENSG00000187118","CMC1","HGNC:28783",1,0.02,FALSE
+"ENSG00000188322_at","SH3 domain binding kinase 1 [Source:HGNC Symbol;Acc:HGNC:17699]","ENSG00000188322","SBK1","HGNC:17699",1,0.02,FALSE
+"ENSG00000188393_at","C-type lectin domain family 2, member A [Source:HGNC Symbol;Acc:HGNC:24191]","ENSG00000188393","CLEC2A","HGNC:24191",1,0.02,FALSE
+"ENSG00000196433_at","acetylserotonin O-methyltransferase [Source:HGNC Symbol;Acc:HGNC:750]","ENSG00000196433","ASMT","HGNC:750",1,0.02,FALSE
+"ENSG00000196632_at","WNK lysine deficient protein kinase 3 [Source:HGNC Symbol;Acc:HGNC:14543]","ENSG00000196632","WNK3","HGNC:14543",1,0.02,FALSE
+"ENSG00000196781_at","transducin-like enhancer of split 1 (E(sp1) homolog, Drosophila) [Source:HGNC Symbol;Acc:HGNC:11837]","ENSG00000196781","TLE1","HGNC:11837",1,0.02,FALSE
+"ENSG00000196782_at","mastermind-like 3 (Drosophila) [Source:HGNC Symbol;Acc:HGNC:16272]","ENSG00000196782","MAML3","HGNC:16272",1,0.02,FALSE
+"ENSG00000197043_at","annexin A6 [Source:HGNC Symbol;Acc:HGNC:544]","ENSG00000197043","ANXA6","HGNC:544",1,0.02,FALSE
+"ENSG00000197992_at","C-type lectin domain family 9, member A [Source:HGNC Symbol;Acc:HGNC:26705]","ENSG00000197992","CLEC9A","HGNC:26705",1,0.02,FALSE
+"ENSG00000198157_at","high mobility group nucleosome binding domain 5 [Source:HGNC Symbol;Acc:HGNC:8013]","ENSG00000198157","HMGN5","HGNC:8013",1,0.02,FALSE
+"ENSG00000198624_at","coiled-coil domain containing 69 [Source:HGNC Symbol;Acc:HGNC:24487]","ENSG00000198624","CCDC69","HGNC:24487",1,0.02,FALSE
+"ENSG00000198825_at","inositol polyphosphate-5-phosphatase F [Source:HGNC Symbol;Acc:HGNC:17054]","ENSG00000198825","INPP5F","HGNC:17054",1,0.02,FALSE
+"ENSG00000199492_at","RNA, U6 small nuclear 1313, pseudogene [Source:HGNC Symbol;Acc:HGNC:48276]","ENSG00000199492","RNU6-1313P","HGNC:48276",1,0.02,FALSE
+"ENSG00000199546_at","Y RNA [Source:RFAM;Acc:RF00019]","ENSG00000199546","","",1,0.02,FALSE
+"ENSG00000200037_at","RNA, 5S ribosomal pseudogene 32 [Source:HGNC Symbol;Acc:HGNC:42608]","ENSG00000200037","RNA5SP32","HGNC:42608",1,0.02,FALSE
+"ENSG00000200222_at","Small nucleolar RNA U3 [Source:RFAM;Acc:RF00012]","ENSG00000200222","","",1,0.02,FALSE
+"ENSG00000200243_at","RNA, 7SK small nuclear pseudogene 79 [Source:HGNC Symbol;Acc:HGNC:45803]","ENSG00000200243","RN7SKP79","HGNC:45803",1,0.02,FALSE
+"ENSG00000201624_at","Y RNA [Source:RFAM;Acc:RF00019]","ENSG00000201624","","",1,0.02,FALSE
+"ENSG00000203797_at","D-aspartate oxidase [Source:HGNC Symbol;Acc:HGNC:2727]","ENSG00000203797","DDO","HGNC:2727",1,0.02,FALSE
+"ENSG00000204019_at","cancer/testis antigen 83 [Source:HGNC Symbol;Acc:HGNC:33494]","ENSG00000204019","CT83","HGNC:33494",1,0.02,FALSE
+"ENSG00000204033_at","leucine-rich repeat, immunoglobulin-like and transmembrane domains 2 [Source:HGNC Symbol;Acc:HGNC:23443]","ENSG00000204033","LRIT2","HGNC:23443",1,0.02,FALSE
+"ENSG00000205837_at","long intergenic non-protein coding RNA 487 [Source:HGNC Symbol;Acc:HGNC:42947]","ENSG00000205837","LINC00487","HGNC:42947",1,0.02,FALSE
+"ENSG00000206887_at","RNA, U6 small nuclear 1008, pseudogene [Source:HGNC Symbol;Acc:HGNC:47971]","ENSG00000206887","RNU6-1008P","HGNC:47971",1,0.02,FALSE
+"ENSG00000213057_at","chromosome 1 open reading frame 220 [Source:HGNC Symbol;Acc:HGNC:33805]","ENSG00000213057","C1orf220","HGNC:33805",1,0.02,FALSE
+"ENSG00000215386_at","mir-99a-let-7c cluster host gene (non-protein coding) [Source:HGNC Symbol;Acc:HGNC:1274]","ENSG00000215386","MIR99AHG","HGNC:1274",1,0.02,FALSE
+"ENSG00000222251_at","RNA, 5S ribosomal pseudogene 95 [Source:HGNC Symbol;Acc:HGNC:42893]","ENSG00000222251","RNA5SP95","HGNC:42893",1,0.02,FALSE
+"ENSG00000222313_at","RNA, 7SK small nuclear pseudogene 267 [Source:HGNC Symbol;Acc:HGNC:45991]","ENSG00000222313","RN7SKP267","HGNC:45991",1,0.02,FALSE
+"ENSG00000231007_at","cell division cycle 20 pseudogene 1 [Source:HGNC Symbol;Acc:HGNC:29487]","ENSG00000231007","CDC20P1","HGNC:29487",1,0.02,FALSE
+"ENSG00000238882_at","RNA, U6 small nuclear 329, pseudogene [Source:HGNC Symbol;Acc:HGNC:47292]","ENSG00000238882","RNU6-329P","HGNC:47292",1,0.02,FALSE
+"ENSG00000244405_at","ets variant 5 [Source:HGNC Symbol;Acc:HGNC:3494]","ENSG00000244405","ETV5","HGNC:3494",1,0.02,FALSE
+"ENSG00000251763_at","RNA, U6 small nuclear 470, pseudogene [Source:HGNC Symbol;Acc:HGNC:47433]","ENSG00000251763","RNU6-470P","HGNC:47433",1,0.02,FALSE
+"ENSG00000252249_at","Small nucleolar RNA SNORA18 [Source:RFAM;Acc:RF00425]","ENSG00000252249","","",1,0.02,FALSE
+"ENSG00000252472_at","RNA, U6 small nuclear 521, pseudogene [Source:HGNC Symbol;Acc:HGNC:47484]","ENSG00000252472","RNU6-521P","HGNC:47484",1,0.02,FALSE
+"ENSG00000253148_at","regulator of G-protein signaling 21 [Source:HGNC Symbol;Acc:HGNC:26839]","ENSG00000253148","RGS21","HGNC:26839",1,0.02,FALSE
+"ENSG00000277734_at","T cell receptor alpha constant [Source:HGNC Symbol;Acc:HGNC:12029]","ENSG00000277734","TRAC","HGNC:12029",1,0.02,FALSE
+"ENSG00000279512_at",NA,"ENSG00000279512","","",1,0.02,FALSE

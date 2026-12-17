@@ -1,0 +1,12 @@
+"metric","value"
+"Number of samples",763
+"Number of expression features",21641
+"Duplicate sample identifiers",0
+"Duplicate probe identifiers",0
+"Duplicate gene symbols",3
+"Missing HGNC symbols",1415
+"Missing Ensembl identifiers",0
+"Missing expression values",0
+"Non-finite expression values",0
+"Missing subgroup labels",0
+"MYC expression features",1
