@@ -1,0 +1,27 @@
+# Raw and processed data
+data/raw/
+data/processed/
+
+# Intermediate files and trained models
+checkpoints/
+results/models/
+
+# RStudio and R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Local package libraries
+renv/library/
+renv/staging/
+renv/cache/
+
+# Local notes and credentials
+notes.docx
+.Renviron
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
